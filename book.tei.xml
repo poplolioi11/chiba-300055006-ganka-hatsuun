@@ -1,28 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科發蘊》（和田泰然譯稿，千葉大學附屬圖書館亥鼻分館，國書 300055006） / Ganka hatsuun — Wada Taizen’s Japanese Translation of Georg Friedrich Most on Ophthalmology</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun/releases/tag/v0.1.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科発薀」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055006">74664</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>021 每欄〓代表整欄省略。每欄另起一行。〔 〕可標小標題、夾注或小字，〔右｜左〕為雙行小注。保留片假名、合字與圈記。〖 〗為暫讀，□ 為未辨。囗、〼表示原書留空的方框。 ab represents one vertical column. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><div><head>眼科發蘊</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/0"/>
+<TEI xmlns="http://www.tei-c.org/ns/1.0"><teiHeader><fileDesc><titleStmt><title>《眼科發蘊》（和田泰然譯稿，千葉大學附屬圖書館亥鼻分館，國書 300055006） / Ganka hatsuun — Wada Taizen’s Japanese Translation of Georg Friedrich Most on Ophthalmology</title><editor>Chen-Yu Chu</editor></titleStmt><publicationStmt><publisher>GitHub</publisher><idno type="URL">https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun/releases/tag/v0.2.0</idno><availability><p>Editorial material CC BY 4.0. See LICENSE.md.</p></availability></publicationStmt><sourceDesc><p>「眼科発薀」（千葉大学附属図書館所蔵・提供）を翻刻・編集。 <ref target="https://kokusho.nijl.ac.jp/biblio/300055006">74664</ref></p></sourceDesc></fileDesc><encodingDesc><editorialDecl><p>021 每欄〓代表整欄省略。每欄另起一行。〔 〕可標小標題、夾注或小字，〔右｜左〕為雙行小注。保留片假名、合字與圈記。〖 〗為暫讀，□ 為未辨。囗、〼表示原書留空的方框。 ab represents one vertical column. Paired bracket spans, including short headings and annotations, are encoded with hi, uncertainty with unclear.</p></editorialDecl></encodingDesc></teiHeader><text xml:lang="ja"><body><div><head>眼科發蘊</head><pb n="001" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/0"/>
 <pb n="002" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/1"/>
 <pb n="003" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/2"/>
-<ab xml:id="c003L01" type="label" n="L01">眼科發蘊</ab>
-<ab xml:id="c003L02" type="label" n="L02">唱蘭　<unclear>穆</unclear>斯馮　著</ab>
+<ab xml:id="c003L01" type="label" n="L01">眼科發藴</ab>
+<ab xml:id="c003L02" type="label" n="L02">唱蘭　穆斯<unclear>馬</unclear>　著</ab>
 <ab xml:id="c003L03" type="label" n="L03">江戸　和田泰然　譯稿</ab>
-<ab xml:id="c003L04" type="column" n="L04">聖京倔<unclear>性</unclear>眼焮衝</ab>
+<ab xml:id="c003L04" type="column" n="L04">聖京倔性眼焮衝</ab>
 <ab xml:id="c003L05" type="column" n="L05">此症ハ聖京倔ニ由テ眼球眼瞼ノ結膜迄僕謨腺</ab>
 <ab xml:id="c003L06" type="column" n="L06">侵襲セラレ大低熱ヲ兼ヌ且ツ劇症ヲ發スルヿ</ab>
 <ab xml:id="c003L07" type="column" n="L07">少シ輕易ノ眼焮衝ニメ真ノ眼冒寒ナリ此故ニ</ab>
-<ab xml:id="c003L08" type="column" n="L08">唯頭聖京倔咽候焮衝前額疼痛ヲ兼發スルヿ<unclear>多</unclear></ab>
+<ab xml:id="c003L08" type="column" n="L08">唯頭聖京倔咽候焮衝前額疼痛ヲ兼發スルヿ夛</ab>
 <ab xml:id="c003L09" type="column" n="L09">シ又秋時冒寒流行ノ時此ノ眼焮衝流行トス</ab>
 <ab xml:id="c003L10" type="column" n="L10"><hi rend="bracketed">顯證</hi></ab>
 <pb n="004" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/3"/>
 <ab xml:id="c004R01" type="column" n="R01">初ハ眼目乾燥シテ劇シク羞明光輝外気ノ刺衝</ab>
-<ab xml:id="c004R02" type="column" n="R02">ニ堪ヘヌ瘙痒灼熱〆結膜赤色トナリ終ニ膿様</ab>
-<ab xml:id="c004R03" type="column" n="R03">ノ液ヲ漏泄シ夜間眼瞼閉封〆且ツ灼カ如キヲ</ab>
+<ab xml:id="c004R02" type="column" n="R02">ニ堪ヘヌ瘙痒灼熱メ結膜赤色トナリ終ニ膿様</ab>
+<ab xml:id="c004R03" type="column" n="R03">ノ液ヲ漏泄シ夜間眼瞼閉封メ且ツ灼カ如キヲ</ab>
 <ab xml:id="c004R04" type="column" n="R04">覺ヘ見ル所ノ物体皆微紅暈ヲ帶フ</ab>
 <ab xml:id="c004R05" type="column" n="R05"><hi rend="bracketed">預後</hi></ab>
 <ab xml:id="c004R06" type="column" n="R06">療法宜シキヲ得ルニ於テハ二三日間ニ快愈ス若</ab>
-<ab xml:id="c004R07" type="column" n="R07">シ<unclear>警</unclear>畄シテ差サル氏ハ結膜腫脹〆翅膜ヲ生シ或</ab>
+<ab xml:id="c004R07" type="column" n="R07">シ<unclear>稽</unclear>畄シテ痊サル氏ハ結膜腫脹メ翅膜ヲ生シ或</ab>
 <ab xml:id="c004R08" type="column" n="R08">ハ角膜ニ潰瘍ヲ生ス○若シ冒寒后摂生ヲ誤リ</ab>
-<ab xml:id="c004R09" type="column" n="R09">若クハ湿潤剤ヲ外用スルキハ其症変〆紅彩或</ab>
-<ab xml:id="c004R10" type="column" n="R10">ハ水晶液嚢ニ焮衝ヲ發シ是ヨリ〆内醫眼<hi rend="bracketed">水晶｜液嚢</hi></ab>
+<ab xml:id="c004R09" type="column" n="R09">若クハ湿潤剤ヲ外用スルキハ其症変メ紅彩或</ab>
+<ab xml:id="c004R10" type="column" n="R10">ハ水晶液嚢ニ焮衝ヲ發シ是ヨリメ内醫眼<hi rend="bracketed">水晶｜液嚢</hi></ab>
 <ab xml:id="c004L01" type="column" n="L01">続<hi rend="bracketed">ス発ス｜ルヲ云</hi>或ハ水晶液ノ水腫ヲ發ス<hi rend="bracketed">水晶液ト名ク｜ル故ニ水様ノ</hi></ab>
 <ab xml:id="c004L02" type="column" n="L02"><hi rend="bracketed">モノナルカ如シ然ルニ此ノ物ハ凝固ノ體ナル｜ヿ人々知ル處ナリ故ニ水腫ヲ發スルヿアリ</hi></ab>
 <ab xml:id="c004L03" type="column" n="L03"><hi rend="bracketed">治法</hi></ab>
@@ -39,7 +39,7 @@
 <ab xml:id="c005R03" type="column" n="R03">之ヲ用ユヘシ</ab>
 <ab xml:id="c005R04" type="column" n="R04"><hi rend="bracketed">人</hi>内服剤ハ初メ接骨花浸ニ硝砂ヲ加ヘ或ハ接</ab>
 <ab xml:id="c005R05" type="column" n="R05">骨花民垤列利精ヲ和シ用ヒテ三五日ヲ過ルノ</ab>
-<ab xml:id="c005R06" type="column" n="R06">后甘汞<hi rend="bracketed">半｜ム</hi>金硫黄<hi rend="bracketed">四分｜八一</hi>ム竜脳<hi rend="bracketed">一｜ム</hi>ヲ散ト為シ日ニ三</ab>
+<ab xml:id="c005R06" type="column" n="R06">后甘汞<hi rend="bracketed">半｜ム</hi>金硫黄<hi rend="bracketed">四分｜ノ一</hi>ム竜脳<hi rend="bracketed">一｜ム</hi>ヲ散ト為シ日ニ三</ab>
 <ab xml:id="c005R07" type="column" n="R07">次与ヘ終ニ耳後ニ芫菁膏ヲ貼スヘシ</ab>
 <ab xml:id="c005R08" type="column" n="R08">僂麻質斯性眼焮衝</ab>
 <ab xml:id="c005R09" type="column" n="R09">此症ハ聖京倔眼焮衝ト錯雜シ易ク又二症合</ab>
@@ -52,19 +52,19 @@
 <ab xml:id="c005L06" type="column" n="L06">色ノ雲班ヲ現ハシ或ハ此班角膜ヲ圍繞シ赤輪</ab>
 <ab xml:id="c005L07" type="column" n="L07">ヲ成スヿアリ是僂麻質斯毒ハ筋ノ端末腱様ノ</ab>
 <ab xml:id="c005L08" type="column" n="L08">部ニ附着スルノ性ヲ具フカ故ニ眼目ノ筋根此</ab>
-<ab xml:id="c005L09" type="column" n="L09">處ニ生スルニ由テ此ノ如シ</ab>
+<ab xml:id="c005L09" type="column" n="L09">処ニ生スルニ由テ此ノ如シ</ab>
 <ab xml:id="c005L10" type="column" n="L10"><hi rend="bracketed">丙</hi>聖京倔性ノ者ハ結膜ヲ侵スニ由テ此膜腫脹</ab>
 <pb n="006" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/5"/>
 <ab xml:id="c006R01" type="column" n="R01">シ遂ニ弛緩シテ血線ノ如クニナリ彼此ニ浮揺</ab>
 <ab xml:id="c006R02" type="column" n="R02">スルナリ○僂麻質斯性ノモノハ筋根ニ着カ故</ab>
 <ab xml:id="c006R03" type="column" n="R03">ニ其赤脈固着シテ浮動セズ</ab>
-<ab xml:id="c006R04" type="column" n="R04"><hi rend="bracketed">丁</hi>僂麻質斯眼焮衝ハ其色多クハ殷紅色ニ美シ</ab>
-<ab xml:id="c006R05" type="column" n="R05">聖京倔性眼焮衝ハ其<hi rend="bracketed">色</hi>多クハ菫花色ニ美ス○</ab>
+<ab xml:id="c006R04" type="column" n="R04"><hi rend="bracketed">丁</hi>僂麻質斯眼焮衝ハ其色多クハ殷紅色ニ类シ</ab>
+<ab xml:id="c006R05" type="column" n="R05">聖京倔性眼焮衝ハ其<hi rend="bracketed">色</hi>多クハ菫花色ニ类ス○</ab>
 <ab xml:id="c006R06" type="column" n="R06">又僂广質斯性ノ者ハ終始眼目乾燥シ粘液分泌</ab>
 <ab xml:id="c006R07" type="column" n="R07">増進セス唯倶ニ涙腺疾患ヲ受疼痛劇甚ナル者</ab>
 <ab xml:id="c006R08" type="column" n="R08">ノミ夥シク流涙スルヿアリ</ab>
 <ab xml:id="c006R09" type="column" n="R09"><hi rend="bracketed">戊</hi>僂广質斯ハ聖京倔性ニ比スレハ疼痛劇シク</ab>
-<ab xml:id="c006R10" type="column" n="R10">尚且夜間ニ於テ其疼ミ増進ス</ab>
+<ab xml:id="c006R10" type="column" n="R10">尚且夜間ニ於テ其疼　増進ス</ab>
 <ab xml:id="c006L01" type="column" n="L01"><hi rend="bracketed">己</hi>僂广質斯性ノ眼焮衝ハ眼瞼焮衝スルヿナク</ab>
 <ab xml:id="c006L02" type="column" n="L02">唯眼瞼ノ接際内眥ニ赤色ヲ顯スノミ</ab>
 <ab xml:id="c006L03" type="column" n="L03"><hi rend="bracketed">庚</hi>僂广質斯眼焮衝ニ罹ル者ハ其性ノ頭肩歯痛</ab>
@@ -74,33 +74,33 @@
 <ab xml:id="c006L07" type="column" n="L07">移スルヿ速ナリ</ab>
 <ab xml:id="c006L08" type="column" n="L08"><hi rend="bracketed">豫後</hi></ab>
 <ab xml:id="c006L09" type="column" n="L09">此症ハ聖京倔性ノ者ニ比スレハ危険ナリ何ト</ab>
-<ab xml:id="c006L10" type="column" n="L10">ナレハ経過緩慢ニ〆焮衝彼此轉移シ易レ遂ニ</ab>
+<ab xml:id="c006L10" type="column" n="L10">ナレハ経過緩慢ニメ焮衝彼此轉移シ易レ遂ニ</ab>
 <pb n="007" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/6"/>
-<ab xml:id="c007R01" type="column" n="R01">虹彩ヲ侵襲シ時トメハ水泡ヲ貼シ其水泡動</ab>
-<ab xml:id="c007R02" type="column" n="R02">モスレハ梅瘡ニ美似セル潰瘍ニ変シ遂ニ紅彩</ab>
+<ab xml:id="c007R01" type="column" n="R01">虹彩ヲ侵襲シ時トメハ水泡ヲ胎シ其水泡動</ab>
+<ab xml:id="c007R02" type="column" n="R02">モスレハ梅瘡ニ类似セル潰瘍ニ変シ遂ニ紅彩</ab>
 <ab xml:id="c007R03" type="column" n="R03">ノ脱出ヲ誘フニ由テナリ</ab>
 <ab xml:id="c007R04" type="column" n="R04"><hi rend="bracketed">治法</hi></ab>
-<ab xml:id="c007R05" type="column" n="R05">諸寒冷湿潤及ヒ眼水薬ヲ避ケ顔面ヲ洗フヿヲ禁</ab>
-<ab xml:id="c007R06" type="column" n="R06">ス若シ之ヲ犯ス<unclear>片</unclear>ハ其毒轉移シテ動モスレハ</ab>
+<ab xml:id="c007R05" type="column" n="R05">諸寒冷湿潤及ヒ眼水藥ヲ避ケ顔面ヲ洗フヿヲ禁</ab>
+<ab xml:id="c007R06" type="column" n="R06">ス若シ之ヲ犯ス<unclear>氏</unclear>ハ其毒轉移シテ動モスレハ</ab>
 <ab xml:id="c007R07" type="column" n="R07">虹彩ヲ侵シ危険ノ症ヲ続發ス</ab>
-<ab xml:id="c007R08" type="column" n="R08">○脚湯ヲ行ヒ加密列花接骨花ノ嚢薬ヲ以テ乾</ab>
+<ab xml:id="c007R08" type="column" n="R08">○脚湯ヲ行ヒ加密列花接骨花ノ嚢藥ヲ以テ乾</ab>
 <ab xml:id="c007R09" type="column" n="R09">罨シ頸ニ芫菁膏ヲ貼シ甘汞竜脳金硫黄<hi rend="bracketed">聖京｜倔眼</hi></ab>
-<ab xml:id="c007R10" type="column" n="R10"><hi rend="bracketed">焮衝ニ挙タ｜ル散方</hi>ヲ内服セシメ三四日ヲ経テハ亜鉛華<hi rend="bracketed">一｜匁</hi></ab>
-<ab xml:id="c007L01" type="column" n="L01">豕脂<hi rend="bracketed">二｜了</hi>ニ加ヘ膏トナシ眼眥ニナジリ擦入スヘシ○頑</ab>
+<ab xml:id="c007R10" type="column" n="R10"><hi rend="bracketed">焮衝ニ挙タ｜ル散方</hi>ヲ内服セシ<unclear>メ</unclear>三四日ヲ経テハ亜鉛華<hi rend="bracketed">一｜<unclear>匁</unclear></hi></ab>
+<ab xml:id="c007L01" type="column" n="L01">豕脂<hi rend="bracketed">二｜<unclear>了</unclear></hi>ニ加ヘ膏トナシ眼眥ニナジリ擦入スヘシ○頑</ab>
 <ab xml:id="c007L02" type="column" n="L02">固ノ症ニ於テハ阿芙蓉液単味ヲ取リ日ニ三次</ab>
 <ab xml:id="c007L03" type="column" n="L03">一二滴宛眼中ニ点滴シ頸ニ發疹膏ヲ摩擦シ又</ab>
 <ab xml:id="c007L04" type="column" n="L04">水銀膏ニ竜脳ヲ加ヘ眼ノ周囲ニ塗擦ス布羅涅</ab>
 <ab xml:id="c007L05" type="column" n="L05">児<hi rend="bracketed">モシハニ似テ軟｜カナル織物ノ名</hi>以テ眼ヲ覆フ</ab>
 <ab xml:id="c007L06" type="column" n="L06">麻疹毒眼焮衝</ab>
-<ab xml:id="c007L07" type="column" n="L07">此症ニ於テハ麻疹發見ノ期時ニ發シ其景況聖</ab>
+<ab xml:id="c007L07" type="column" n="L07">此症ニ於テハ麻疹發見ノ期時ニ發シ其景况聖</ab>
 <ab xml:id="c007L08" type="column" n="L08">京倔様眼焮衝ニ全ク同<hi rend="bracketed">シ</hi>キモノナリ</ab>
 <ab xml:id="c007L09" type="column" n="L09"><hi rend="bracketed">治法</hi></ab>
 <ab xml:id="c007L10" type="column" n="L10">温乳ヲ以テ眼ヲ洗ヒ暗室ニ住セシメ麻疹ノ瘡</ab>
 <pb n="008" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/7"/>
-<ab xml:id="c008R01" type="column" n="R01">法ヲ行<hi rend="bracketed">フ</hi>ヘシ</ab>
+<ab xml:id="c008R01" type="column" n="R01">法ヲ行<hi rend="bracketed">フ</hi>ベシ</ab>
 <ab xml:id="c008R02" type="column" n="R02">猩絨熱眼焮衝</ab>
-<ab xml:id="c008R03" type="column" n="R03">此症ハ稀ニ猩絨熱ニ兼發セル者ニ〆麻疹眼焮</ab>
-<ab xml:id="c008R04" type="column" n="R04">衝ノ如ク常ニ兼發スル者ニ非ス若シ藥病ト〆</ab>
+<ab xml:id="c008R03" type="column" n="R03">此症ハ稀ニ猩絨熱ニ兼發セル者ニメ麻疹眼焮</ab>
+<ab xml:id="c008R04" type="column" n="R04">衝ノ如ク常ニ兼發スル者ニ非ス若シ藥病トメ</ab>
 <ab xml:id="c008R05" type="column" n="R05">之ヲ發スルキハ眼神至及ヒ網膜ヲ侵襲シテ黒</ab>
 <ab xml:id="c008R06" type="column" n="R06">内障ヲ続發シ易シ</ab>
 <ab xml:id="c008R07" type="column" n="R07"><hi rend="bracketed">治法</hi></ab>
@@ -109,35 +109,35 @@
 <ab xml:id="c008R10" type="column" n="R10">痘毒眼焮衝</ab>
 <ab xml:id="c008L01" type="column" n="L01">此症ハ輒モスレハ濃潰ニ変シ或ハ角膜蒲萄腫</ab>
 <ab xml:id="c008L02" type="column" n="L02">等ヲナシ失明ニ至ルカ故ニ危険ノ眼焮衝トス</ab>
-<ab xml:id="c008L03" type="column" n="L03">殊ニ再ヒ眼球ニ痘瘡ヲ多發スルカ如キハ最モ</ab>
-<ab xml:id="c008L04" type="column" n="L04">険悪ノ者ナリ○其症ヲ区別シテ左ニ列挙ス</ab>
+<ab xml:id="c008L03" type="column" n="L03">殊ニ再ヒ眼球ニ痘瘡ヲ夛發スルカ如キハ最モ</ab>
+<ab xml:id="c008L04" type="column" n="L04">険悪ノ者ナリ○其症ヲ區別シテ左ニ列挙ス</ab>
 <ab xml:id="c008L05" type="column" n="L05"><hi rend="bracketed">君</hi>此焮衝多クハ痘毒ノ轉移ニ由テ痘結痂ノ時</ab>
 <ab xml:id="c008L06" type="column" n="L06">期ニ当テ不意ニ片眼或ハ両眼再ヒ腫脹スルナリ</ab>
 <ab xml:id="c008L07" type="column" n="L07">○痘毒轉移スレハ角膜ニ焮衝ヲ兼子易ク遂ニ</ab>
 <ab xml:id="c008L08" type="column" n="L08">悲哀ス可キ続症ニ陥ル乃チ角膜渾濁トナリ或</ab>
-<ab xml:id="c008L09" type="column" n="L09">豕肉状トナリ是ヨリ〆紅彩脱出シ或ハ蒲萄腫</ab>
+<ab xml:id="c008L09" type="column" n="L09">豕肉状トナリ是ヨリメ紅彩脱出シ或ハ蒲萄腫</ab>
 <ab xml:id="c008L10" type="column" n="L10">トナリ或ハ膿潰シテ眼球ヲ失滅スルニ至ル○</ab>
 <pb n="009" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/8"/>
 <ab xml:id="c009R01" type="column" n="R01">又此症ハ痘ノ初メニ於テ面部腫脹シ眼ヲ封閉</ab>
 <ab xml:id="c009R02" type="column" n="R02">スル者ト異ナリ宜シク之ヲ区別スヘシ此ノ眼</ab>
-<ab xml:id="c009R03" type="column" n="R03">ヲ封ハ原ト痘ノ常症ニ〆驚悚ス可キ者ニ非ス</ab>
+<ab xml:id="c009R03" type="column" n="R03">ヲ封ハ原ト痘ノ常症ニメ驚<unclear>悚</unclear>ス可キ者ニ非ス</ab>
 <ab xml:id="c009R04" type="column" n="R04"><hi rend="bracketed">治法</hi></ab>
 <ab xml:id="c009R05" type="column" n="R05">痘毒轉移シテ眼焮衝ヲ發スルキハ先ツ微温浴</ab>
 <ab xml:id="c009R06" type="column" n="R06">ヲ行ヒ尓后速ニ芫菁膏ヲ項ニ貼シ翌日ニ至リ</ab>
 <ab xml:id="c009R07" type="column" n="R07">再ヒ両膊ニ之ヲ貼シ内服ニハ竜脳金硫黄ノ合</ab>
 <ab xml:id="c009R08" type="column" n="R08">剤肉浸汁蒲萄酒幾那煎等ヲ用ヒ左ノ方ヲ外用</ab>
-<ab xml:id="c009R09" type="column" n="R09">スベシ　朱汞<hi rend="bracketed">一｜ム</hi>　蒸餾水<hi rend="bracketed">四｜了</hi>　阿芙蓉液<hi rend="bracketed">二｜了</hi>右調</ab>
-<ab xml:id="c009R10" type="column" n="R10">匀シ木綿ニ蘸シ微温ニ〆眼上ニ置キ之ヲ蒸罨</ab>
+<ab xml:id="c009R09" type="column" n="R09">スベシ　<unclear>外</unclear>汞<hi rend="bracketed">一｜ム</hi>　蒸餾水<hi rend="bracketed">四｜了</hi>　阿芙蓉液<hi rend="bracketed">二｜了</hi>右調</ab>
+<ab xml:id="c009R10" type="column" n="R10">勻シ木綿ニ蘸シ微温ニメ眼上ニ置キ之ヲ蒸<unclear>慰</unclear></ab>
 <ab xml:id="c009L01" type="column" n="L01">ス○日ヲ経ルニ後ヒ漸次ニ阿芙蓉液ヲ増加シ</ab>
 <ab xml:id="c009L02" type="column" n="L02">終ニ単阿芙蓉液ニ皓礬少許ヲ加ヘ用ユルニ至</ab>
 <ab xml:id="c009L03" type="column" n="L03">ルベシ○角膜ヲ鍼刺スルヿ害アリ何トナレハ</ab>
-<ab xml:id="c009L04" type="column" n="L04">之ヲ刺ト雖氏膿ヲ泄出スルヿナキニ由テナリ</ab>
-<ab xml:id="c009L05" type="column" n="L05"><hi rend="bracketed">天</hi>稀ニハ痘瘡ヲ眼球ニ發スルヿアリト雖氏世</ab>
+<ab xml:id="c009L04" type="column" n="L04">之ヲ刺ト<unclear>金</unclear>氏膿ヲ泄出スルヿナキニ由テナリ</ab>
+<ab xml:id="c009L05" type="column" n="L05"><hi rend="bracketed">天</hi>稀ニハ痘瘡ヲ眼球ニ發スルヿアリト<unclear>金</unclear>氏世</ab>
 <ab xml:id="c009L06" type="column" n="L06">人思カ如ク険悪ニ非ス唯之ニ由テ僅ノ班点ヲ</ab>
 <ab xml:id="c009L07" type="column" n="L07">遺シ角膜焮衝スルニ至ルヿナシ故ニ治療ハ自</ab>
 <ab xml:id="c009L08" type="column" n="L08">然ニ任スルヲ佳トス決シテ是ヲ破開スルヿナ</ab>
 <ab xml:id="c009L09" type="column" n="L09">カレ</ab>
-<ab xml:id="c009L10" type="column" n="L10"><hi rend="bracketed">地</hi>痘ノ初期顔面膨脹スル時之ニ由テ涙液瀦溜</ab>
+<ab xml:id="c009L10" type="column" n="L10"><hi rend="bracketed">地</hi>痘ノ初期顔面膨脹スル時之ニ由テ涙液<unclear>滯</unclear>溜</ab>
 <pb n="010" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/9"/>
 <ab xml:id="c010R01" type="column" n="R01">シ或ハ眼瞼ノ痘痂目ヲ侵シ赤色トナルヿアリ</ab>
 <ab xml:id="c010R02" type="column" n="R02">此症ハ前症ヨリモ危険ニアラス故ニ唯小ナル</ab>
@@ -146,7 +146,7 @@
 <ab xml:id="c010R05" type="column" n="R05">疥癬様眼焮衝</ab>
 <ab xml:id="c010R06" type="column" n="R06">此症ハ○輒モスレハ濃潰ニ変シ或ハ角膜蒲萄腫</ab>
 <ab xml:id="c010R07" type="column" n="R07">頸頭部ヲ侵シ終眼目ニ延及シ眼瞼ニ焮衝ヲ發</ab>
-<ab xml:id="c010R08" type="column" n="R08">起スル者ニ〆迷僕謨様腺病的ノ分利ヲ為スニ</ab>
+<ab xml:id="c010R08" type="column" n="R08">起スル者ニメ迷僕謨様腺病的ノ分利ヲ為スニ</ab>
 <ab xml:id="c010R09" type="column" n="R09">由テ發ス眼瞼焮衝ト異アリ</ab>
 <ab xml:id="c010R10" type="column" n="R10"><hi rend="bracketed">確證</hi></ab>
 <ab xml:id="c010L01" type="column" n="L01">睫毛中及ヒ眼ノ近傍彼此ノ部ニ慢性ノ小疹ヲ發</ab>
@@ -156,120 +156,120 @@
 <ab xml:id="c010L05" type="column" n="L05"><hi rend="bracketed">質没担</hi>ヲ内服セシメテ皮膚病ヲ治スベシ</ab>
 <ab xml:id="c010L06" type="column" n="L06"><hi rend="bracketed">第二</hi>皮膚病眼瞼ヲ侵サントスルキハ勉メテ之</ab>
 <ab xml:id="c010L07" type="column" n="L07">ヲ防治スヘシ此外用治ニ由テ悉ク皮膚病ヲ治</ab>
-<ab xml:id="c010L08" type="column" n="L08">スルヿ能ワスト雖氏<hi rend="bracketed">ゴウラールト</hi>水ニ阿芙蓉</ab>
+<ab xml:id="c010L08" type="column" n="L08">スルヿ能ワスト<unclear>金</unclear>氏<hi rend="bracketed">ゴウラールト</hi>水ニ阿芙蓉</ab>
 <ab xml:id="c010L09" type="column" n="L09">丁幾ヲ加ヘ或ハ亜鉛花膏ニ阿芙蓉ヱキス剤ヲ</ab>
 <ab xml:id="c010L10" type="column" n="L10">加ヘ之ヲ貼スルキハ眼目ノ近傍ニ發スル小疹</ab>
 <pb n="011" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/10"/>
 <ab xml:id="c011R01" type="column" n="R01">ヲ治シ眼球ヲ侵襲スルヿヲ防ク若シ病已ニ眼</ab>
 <ab xml:id="c011R02" type="column" n="R02">中ヲ侵スニ至テハ鉛<hi rend="bracketed">按スルニ鉛｜糖ナラン</hi>ニ阿芙蓉ヲ加ヘ</ab>
-<ab xml:id="c011R03" type="column" n="R03">或ハ猛汞ニ阿芙蓉ヲ加ヘ水薬ヲ製シ微温ニ〆</ab>
-<ab xml:id="c011R04" type="column" n="R04">用ユルヲ此症ノ主薬トス</ab>
+<ab xml:id="c011R03" type="column" n="R03">或ハ猛汞ニ阿芙蓉ヲ加ヘ水藥ヲ製シ微温ニメ</ab>
+<ab xml:id="c011R04" type="column" n="R04">用ユルヲ此症ノ主<unclear>藥</unclear>トス</ab>
 <ab xml:id="c011R05" type="column" n="R05">瘰癧性眼焮衝</ab>
-<ab xml:id="c011R06" type="column" n="R06">此症ハ瘰癧質ニ〆二三才ノ小児ニ於テ多ク發</ab>
+<ab xml:id="c011R06" type="column" n="R06">此症ハ瘰癧質ニメ二三才ノ小児ニ於テ多ク發</ab>
 <ab xml:id="c011R07" type="column" n="R07">見ス此ノ如キ小児ハ原ト腺ニ病アルニ因テ始</ab>
 <ab xml:id="c011R08" type="column" n="R08">メ眼瞼ノ焮衝ヲ發シ終ニ角膜ニ水泡班点小潰</ab>
-<ab xml:id="c011R09" type="column" n="R09">瘍ヲ生シ易ク其症甚タ頑固ニ〆数年稽畄シ迷</ab>
-<ab xml:id="c011R10" type="column" n="R10">僕謨様甚シク腫脹〆眼瞼ノ内面赤色トナリ恰</ab>
-<ab xml:id="c011L01" type="column" n="L01">モ緋天鵞ヲ覆フカ如ク又屢ミ麦粒ヲ發シ時ト</ab>
+<ab xml:id="c011R09" type="column" n="R09">瘍ヲ生シ易ク其症甚タ頑固ニメ数年稽畄シ迷</ab>
+<ab xml:id="c011R10" type="column" n="R10">僕謨様甚シク腫脹メ眼瞼ノ内面赤色トナリ恰</ab>
+<ab xml:id="c011L01" type="column" n="L01">モ緋天鵞ヲ覆フカ如ク又屢ヽ麦粒ヲ發シ時ト</ab>
 <ab xml:id="c011L02" type="column" n="L02">メ羞明甚シク眼瞼ヲ開クヿ能ハス若シ強テ之ヲ</ab>
 <ab xml:id="c011L03" type="column" n="L03">開カントセバ眼瞼水中ニ浮フカ如ク涙夥シク</ab>
-<ab xml:id="c011L04" type="column" n="L04">出テ其液酷厲ニ〆頬顴ノ皮膚剥脱スルニ至リ</ab>
+<ab xml:id="c011L04" type="column" n="L04">出テ其液酷厉ニメ頬顧ノ皮膚剥脱スルニ至リ</ab>
 <ab xml:id="c011L05" type="column" n="L05">毎朝眼瞼閉着スルニ由テ屢摩擦傷シ顔面ヲ枕</ab>
 <ab xml:id="c011L06" type="column" n="L06">ニ当テ伏臥スルヲ好ミ已ニ前頭ノ發疹耳瘍</ab>
-<ab xml:id="c011L07" type="column" n="L07">等ノ諸徴候ト瘰癧質ノ容貌トヲ参考スレハ</ab>
+<ab xml:id="c011L07" type="column" n="L07">等ノ諸徴候ト瘰癧質ノ容顔トヲ参考スレハ</ab>
 <ab xml:id="c011L08" type="column" n="L08">鋭敏ナラサル者モ之ヲ弁知スベシ</ab>
 <ab xml:id="c011L09" type="column" n="L09"><hi rend="bracketed">治法</hi></ab>
-<ab xml:id="c011L10" type="column" n="L10"><hi rend="bracketed">第一</hi>主ト〆腺病ヲ療シ之ニ効アル薬剤ヲ内服</ab>
+<ab xml:id="c011L10" type="column" n="L10"><hi rend="bracketed">第一</hi>主トメ腺病ヲ療シ之ニ効アル藥剤ヲ内服</ab>
 <pb n="012" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/11"/>
 <ab xml:id="c012R01" type="column" n="R01">セシムベシ然氏単ニ内服ノミヲ以テ未タ足レ</ab>
-<ab xml:id="c012R02" type="column" n="R02">リトス若シ之ヲ怠ル<unclear>片</unclear>ハ大疾患ヲ残シ殊ニ角</ab>
+<ab xml:id="c012R02" type="column" n="R02">リトス若シ之ヲ怠ル<unclear>氏</unclear>ハ大疾患ヲ残シ殊ニ角</ab>
 <ab xml:id="c012R03" type="column" n="R03">膜曇暗ヲナスニ至ル○此症夏時ニ於テハ軽快</ab>
 <ab xml:id="c012R04" type="column" n="R04">シ春秋及ヒ天気俄ニ変易スル時ハ復タ劇發ス</ab>
-<ab xml:id="c012R05" type="column" n="R05">眼瞼弛緩〆懸垂シ其静脈膨脹〆天藍色トナリ</ab>
+<ab xml:id="c012R05" type="column" n="R05">眼瞼弛緩メ懸垂シ其静脈膨脹メ天藍色トナリ</ab>
 <ab xml:id="c012R06" type="column" n="R06">眼瞼ノ開闔困難ヲ覚ヘルハ此症ハ再發スヘキ</ab>
 <ab xml:id="c012R07" type="column" n="R07">前徴ナリ此ノ再發ヲ防クニハ耳後ニ芫菁膏ヲ</ab>
-<ab xml:id="c012R08" type="column" n="R08">貼シ薄荷葉加密尓列花接骨花ノ嚢薬ヲ乾罨</ab>
+<ab xml:id="c012R08" type="column" n="R08">貼シ薄荷葉加密尓列花接骨花ノ嚢藥ヲ乾罨</ab>
 <ab xml:id="c012R09" type="column" n="R09">シ　甘汞<hi rend="bracketed">一｜ム</hi>或ハ<hi rend="bracketed">二｜ム</hi>　蒟刺巴根<hi rend="bracketed">十｜ル</hi>ノ下剤ヲ行フヘ</ab>
 <ab xml:id="c012R10" type="column" n="R10">シ</ab>
 <ab xml:id="c012L01" type="column" n="L01"><hi rend="bracketed">第二</hi>此ノ眼焮衝慢性ナルヲ常トス然氏急速ニ</ab>
 <ab xml:id="c012L02" type="column" n="L02">發見シ或ハ時期ヲ定メテ急發スル者ナリ○此</ab>
-<ab xml:id="c012L03" type="column" n="L03">薬嚢ニ由テ湿潤トナル時ハ屢之ヲ更換スベシ又</ab>
-<ab xml:id="c012L04" type="column" n="L04">始メ甘汞単味ヲ内服セシメ尓后金硫黄矢鳩<unclear>答</unclear></ab>
-<ab xml:id="c012L05" type="column" n="L05">薬ヲ加ヘ与フ<hi rend="bracketed">矢鳩<unclear>答</unclear>ハ微量ニ｜テハ効ヲ奏セス</hi>○焮衝減退シ羞</ab>
+<ab xml:id="c012L03" type="column" n="L03">茅嚢ニ由テ湿潤トナル時ハ屢之ヲ更換スベシ又</ab>
+<ab xml:id="c012L04" type="column" n="L04">始メ甘汞単味ヲ内服セシメ尓后金硫黄失鳩咎</ab>
+<ab xml:id="c012L05" type="column" n="L05">葉ヲ加ヘ与フ<hi rend="bracketed">失鳩咎ハ微量ニ｜テハ効ヲ奏セス</hi>○焮衝減退シ羞</ab>
 <ab xml:id="c012L06" type="column" n="L06">明涙流等ノ症ナキハ猛汞ニ阿芙蓉ヲ加ヘ微温</ab>
 <ab xml:id="c012L07" type="column" n="L07">ニナシ蒸湿シ終リニ至テ阿芙蓉丁幾ニ鉛糖玫</ab>
 <ab xml:id="c012L08" type="column" n="L08">瑰水ヲ昆和シテ之ヲ外用シ芫菁膏ヲ持長シ若</ab>
 <ab xml:id="c012L09" type="column" n="L09">シ前頭ニ發疹アル者ハ勉テ頭ヲ刷擦シ或ハ發</ab>
 <ab xml:id="c012L10" type="column" n="L10">疹膏ヲ塗擦シテ再發ヲ促ス可シ</ab>
 <pb n="013" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/12"/>
-<ab xml:id="c013R01" type="column" n="R01"><hi rend="bracketed">第三</hi>慢性ノ者ハ諸症荏苒ト〆変化セス又定時</ab>
+<ab xml:id="c013R01" type="column" n="R01"><hi rend="bracketed">第三</hi>慢性ノ者ハ諸症荏苒トメ変化セス又定時</ab>
 <ab xml:id="c013R02" type="column" n="R02">ノ發作著シカラス数年ノ間稽畄ス此ノ如キハ</ab>
 <ab xml:id="c013R03" type="column" n="R03">幾那煎ヲトリ冷ヲ候ヒ濾過シテ外用スレハ卓効</ab>
-<ab xml:id="c013R04" type="column" n="R04">アリ其后オフタセリクテリー軟膏<hi rend="bracketed">ヘレシピサ｜フルノ巻末詳</hi></ab>
+<ab xml:id="c013R04" type="column" n="R04">アリ其后オフタセリクテリー軟膏<hi rend="bracketed">ヘレシピサ｜フルノ委未詳</hi></ab>
 <ab xml:id="c013R05" type="column" n="R05">ヲ外用スヘシ此膏ハ發疹頬顴ノ剥脱等ヲ愈</ab>
 <ab xml:id="c013R06" type="column" n="R06">ス効ヲ兼ヌ○眼知覚鋭ノ症未退カサル者ハ左</ab>
-<ab xml:id="c013R07" type="column" n="R07">ノ膏ヲ貼スヘシ効アリ　赤降汞<hi rend="bracketed">半｜了</hi><hi rend="bracketed">シンキー｜フルウム</hi><unclear>了</unclear></ab>
+<ab xml:id="c013R07" type="column" n="R07">ノ膏ヲ貼スヘシ効アリ　赤降汞<hi rend="bracketed">半｜了</hi><hi rend="bracketed">シンキ一｜フルウム</hi>了</ab>
 <ab xml:id="c013R08" type="column" n="R08">家猪脂<hi rend="bracketed">一｜了</hi>　右細密ニ研磨混和シ眼膏トナシ</ab>
-<ab xml:id="c013R09" type="column" n="R09">朝夕二次用ヒ兼テ矢鳩<unclear>答</unclear>泥昌根水楊梅幾那括</ab>
+<ab xml:id="c013R09" type="column" n="R09">朝夕二次用ヒ兼テ失鳩咎泥昌根水楊梅幾那括</ab>
 <ab xml:id="c013R10" type="column" n="R10">矢亜等ヲ内服セシメ四日或ハ八日毎ニ第一章</ab>
-<ab xml:id="c013L01" type="column" n="L01">ノ治法ニ挙タル下剤ヲ服スルト同般ニ〆患児ヲ</ab>
+<ab xml:id="c013L01" type="column" n="L01">ノ治法ニ挙タル下剤ヲ服スルト同般ニメ患児ヲ</ab>
 <ab xml:id="c013L02" type="column" n="L02">メ衰弱セシム都テ此症ニ於テハ治療時日ヲ経</ab>
 <ab xml:id="c013L03" type="column" n="L03">ルニ非サレハ全効ヲ収メ難キヲ以テ医モ患者</ab>
 <ab xml:id="c013L04" type="column" n="L04">モ倶ニ倦悪スルヿナク久シク治療ヲ行フヲ要</ab>
 <ab xml:id="c013L05" type="column" n="L05">トス</ab>
 <ab xml:id="c013L06" type="column" n="L06">痛風性眼焮衝　急性及ヒ慢性症</ab>
 <ab xml:id="c013L07" type="column" n="L07"><hi rend="bracketed">第一</hi>急性症ハ中年ヲ過ル者殊ニ月至已ニ廃ス</ab>
-<ab xml:id="c013L08" type="column" n="L08">ル婦人ニ於テ發スル者其他之ニ<gap reason="illegible"/>スルヿ少ナシ</ab>
+<ab xml:id="c013L08" type="column" n="L08">ル婦人ニ於テ發スル者其他之ニ囗スルヿ少ナシ</ab>
 <ab xml:id="c013L09" type="column" n="L09">誘因</ab>
 <ab xml:id="c013L10" type="column" n="L10">痛風性ノ者眼ニ損傷金創ヲ受ケ或ハ頭部ヲ冒</ab>
 <pb n="014" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/13"/>
-<ab xml:id="c014R01" type="column" n="R01">寒シ殊ニ<unclear>手足</unclear>ニ痛風ヲ發スルモノ<unclear>足</unclear>脚ヲ寒洗</ab>
+<ab xml:id="c014R01" type="column" n="R01">寒シ殊ニ平旦ニ痛風ヲ發スルモノ旦脚ヲ寒洗</ab>
 <ab xml:id="c014R02" type="column" n="R02">シ或ハ湿潤スル等ヲ此ノ誘因トス</ab>
 <ab xml:id="c014R03" type="column" n="R03"><hi rend="bracketed">顯症</hi>多クハ初メ鞏膜焮衝シテ赤色トナリ劇シ</ab>
 <ab xml:id="c014R04" type="column" n="R04">ク疼痛ス然レ氏腫脹スルヿナキニ由テ庸医認</ab>
 <ab xml:id="c014R05" type="column" n="R05">誤リテ之ヲ軽易ノ症トナフヿアリ</ab>
-<ab xml:id="c014R06" type="column" n="R06">○其疼痛劇烈ニ〆眼窠内ヨリ延テ顳顬上顎</ab>
-<ab xml:id="c014R07" type="column" n="R07">歯齦ニ及ヒ至紅彩ノ毛様体膜ニ焮衝ヲ發シ膿</ab>
+<ab xml:id="c014R06" type="column" n="R06">○其疼痛劇列ニメ眼窠内ヨリ延テ顳顬上顎</ab>
+<ab xml:id="c014R07" type="column" n="R07">歯齦ニ及ヒ王紅彩ノ毛様体膜ニ焮衝ヲ發シ膿</ab>
 <ab xml:id="c014R08" type="column" n="R08">内障孔潤大ノ如キ不幸ノ轉帰ヲナスヿアリ已</ab>
 <ab xml:id="c014R09" type="column" n="R09">ニ失明シテ尚未タ疼痛退カサルヿアリ斯ノ如</ab>
 <ab xml:id="c014R10" type="column" n="R10">キ症ハ終リニ他眼ニ及フノ徴ナリ</ab>
 <ab xml:id="c014L01" type="column" n="L01">若シ療法ヲ怠ルニ於テハ全ク盲トナルカ故ニ</ab>
-<ab xml:id="c014L02" type="column" n="L02">努力〆之ヲ防クベシ</ab>
+<ab xml:id="c014L02" type="column" n="L02">努力メ之ヲ防クベシ</ab>
 <ab xml:id="c014L03" type="column" n="L03"><hi rend="bracketed">治法</hi></ab>
 <ab xml:id="c014L04" type="column" n="L04"><hi rend="bracketed">乾</hi>若シ疾丹毒様焮衝ノ景況ヲ顯シ疼痛眼瞼ヨ</ab>
-<ab xml:id="c014L05" type="column" n="L05">リ始リ淡紅色トナリ水泡状ニ腫脹シ酷厲ノ沕</ab>
-<ab xml:id="c014L06" type="column" n="L06">乙液ヲ分泌シ其因脚痛風ノ内陥ニ由ル者ハ林<hi rend="bracketed">イ</hi></ab>
-<ab xml:id="c014L07" type="column" n="L07">子ノ脚浴ヲ行ヒ<unclear>足</unclear>部ニ芥子泥ヲ貼シ芳香ノ嚢</ab>
+<ab xml:id="c014L05" type="column" n="L05">リ始リ淡紅色トナリ水泡状ニ腫脹シ酷厉ノ沕</ab>
+<ab xml:id="c014L06" type="column" n="L06">乙液ヲ分泌シ其因脚痛風ノ内陥ニ由ル者ハ芥</ab>
+<ab xml:id="c014L07" type="column" n="L07">子ノ脚浴ヲ行ヒ旦部ニ芥子泥ヲ貼シ芳香ノ嚢</ab>
 <ab xml:id="c014L08" type="column" n="L08">薬ニ竜脳ヲ加ヘテ乾罨法ヲ行ヒ頸ニ芫菁膏ヲ</ab>
 <ab xml:id="c014L09" type="column" n="L09">貼シ又単軟膏<hi rend="bracketed">一｜了</hi>阿芙蓉越幾斯<hi rend="bracketed">一｜匁</hi>ヲ加ヘ眼</ab>
 <ab xml:id="c014L10" type="column" n="L10">ノ四沿ニ摩擦スヘシ○若シ已ニ粘液分利スル</ab>
 <pb n="015" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/14"/>
 <ab xml:id="c015R01" type="column" n="R01">ニ及テ粘滑油質ノ品ニ阿芙蓉ヲ加フヘシ眼水</ab>
-<ab xml:id="c015R02" type="column" n="R02">薬ヲ取テ微温ニ〆之ヲ点滴シ或ハ単ニ阿芙蓉液</ab>
+<ab xml:id="c015R02" type="column" n="R02">薬ヲ取テ微温ニメ之ヲ点滴シ或ハ単ニ阿芙蓉液</ab>
 <ab xml:id="c015R03" type="column" n="R03">ヲ点滴スルモ亦効アリ兼テ硝砂加茴香精泥葛根</ab>
-<ab xml:id="c015R04" type="column" n="R04">幾那等ヲ内服セシメ宵ニ至テ抱<unclear>歇</unclear>児斯散ヲ与</ab>
+<ab xml:id="c015R04" type="column" n="R04">幾那等ヲ内服セシメ宵ニ至テ抱<unclear>歛</unclear>児斯散ヲ与</ab>
 <ab xml:id="c015R05" type="column" n="R05">フ</ab>
 <ab xml:id="c015R06" type="column" n="R06"><hi rend="bracketed">坤</hi>鞏膜及ヒ紅彩ノ焮衝甚タシク其因痛風ニ</ab>
 <ab xml:id="c015R07" type="column" n="R07">由ル者ハ乾ニ挙タル治法ヲ行ヒ慎テ寒冷気ヲ</ab>
-<ab xml:id="c015R08" type="column" n="R08">モ避ケ若シ眼ノ知覚鋭ナラス之レニ用ユヘキ者ハ</ab>
+<ab xml:id="c015R08" type="column" n="R08">モ避ケ若シ眼ノ知覚敏ナラス之レニ用ユヘキ者ハ</ab>
 <ab xml:id="c015R09" type="column" n="R09">前ノ竜脳ヲ加ヘベシ薬嚢ヲ以テ乾罨シ頸ニ發</ab>
 <ab xml:id="c015R10" type="column" n="R10">疹膏ヲ摩擦シ終リニ打膿法ヲ行ヒ両耳後ニ</ab>
 <ab xml:id="c015L01" type="column" n="L01">芫菁膏ヲ貼スル等皆偉効アリ</ab>
 <ab xml:id="c015L02" type="column" n="L02"><hi rend="bracketed">第二</hi>慢性症ハ急性症ヨリ多シ喩ヘハ百人患フル</ab>
 <ab xml:id="c015L03" type="column" n="L03">内急性ノ者一人也○痛風固有ル者ニ按テ水晶</ab>
-<ab xml:id="c015L04" type="column" n="L04">液ニ慢性ノ焮衝ヲ發スルヿアリト雖氏初メニ</ab>
-<ab xml:id="c015L05" type="column" n="L05">於テハ其焮衝隠伏〆顯ハレヌ終ニ水晶液曇暗</ab>
+<ab xml:id="c015L04" type="column" n="L04">液ニ慢性ノ焮衝ヲ發スルヿアリト<unclear>雖</unclear>氏初メニ</ab>
+<ab xml:id="c015L05" type="column" n="L05">於テハ其焮衝隠伏メ顯ハレヌ終ニ水晶液曇暗</ab>
 <ab xml:id="c015L06" type="column" n="L06">トナルニ至テ始メテ之ヲ認メ得ル者アリ○常</ab>
-<ab xml:id="c015L07" type="column" n="L07">ニ不<unclear>整</unclear>痛風及ヒ痛風性ノ齲歯痛頭痛耳痛等</ab>
+<ab xml:id="c015L07" type="column" n="L07">ニ不整痛風及ヒ痛風性ノ齲歯痛頭痛耳痛等</ab>
 <ab xml:id="c015L08" type="column" n="L08">ニ罹ル者殊ニ此ノ如キ症ハ血液頭部ニ灌流聚</ab>
-<ab xml:id="c015L09" type="column" n="L09">積シ顔面赤色トナリ銅色ノ疹ヲ發ス<unclear>ル</unclear>如キ症</ab>
+<ab xml:id="c015L09" type="column" n="L09">積シ顔面赤色トナリ銅色ノ疹ヲ發ス<unclear>ルカ</unclear>如キ症</ab>
 <ab xml:id="c015L10" type="column" n="L10">ヲ兼ヌル者ハ此性ノ眼焮衝ヲ患ルヿ多シ</ab>
 <pb n="016" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/15"/>
-<ab xml:id="c016R01" type="column" n="R01">○此症始メ角膜ニ焮衝ヲ起シ醫星ヲ遺シ又同</ab>
+<ab xml:id="c016R01" type="column" n="R01">○此症始メ角膜ニ焮衝ヲ起シ翳星ヲ遺シ又同</ab>
 <ab xml:id="c016R02" type="column" n="R02">時ニ水泡ヲ發シ徹瘍ノ如キ潰瘍ニ変<unclear>シ</unclear>劇痛ス</ab>
-<ab xml:id="c016R03" type="column" n="R03">ルニ由テ諸症瘰癧性ニ美似スト雖氏瘰癧性</ab>
+<ab xml:id="c016R03" type="column" n="R03">ルニ由テ諸症瘰癧性ニ类似スト<unclear>雖</unclear>氏瘰癧性</ab>
 <ab xml:id="c016R04" type="column" n="R04">ノ水泡ハ痛ミナキヲ以テ之レト区別ス○終ニハ</ab>
-<ab xml:id="c016R05" type="column" n="R05">紅彩ニ焮衝ヲ發スルヿ有リト雖氏通常眼瞼ノ</ab>
+<ab xml:id="c016R05" type="column" n="R05">紅彩ニ焮衝ヲ發スルヿ有リト<unclear>雖</unclear>氏通常眼瞼ノ</ab>
 <ab xml:id="c016R06" type="column" n="R06">結膜<hi rend="bracketed">ウーケルタ</hi><hi rend="bracketed">人名</hi><hi rend="bracketed">未詳瞼外反｜ニ傾キ易キ</hi>等ノ症ヲ發ス</ab>
 <ab xml:id="c016R07" type="column" n="R07"><hi rend="bracketed">治法</hi></ab>
 <ab xml:id="c016R08" type="column" n="R08">誘導ノ法方即チ芫菁膏芥子泥脚湯等ヲ行ヒ</ab>
@@ -281,21 +281,21 @@
 <ab xml:id="c016L04" type="column" n="L04">ヘ尚且倶ニ現ルヽ梅毒諸症<hi rend="bracketed">梅瘍又梅毒ヨリ来｜ル瘜肉癬等ヲ云フ</hi></ab>
 <ab xml:id="c016L05" type="column" n="L05">眼焮衝發見ノ景況及ヒ左ニ列挙スル諸件等ヲ</ab>
 <ab xml:id="c016L06" type="column" n="L06">以テ此症ヲ確定スヘシ○全身ノ梅毒ヲ患ル者</ab>
-<ab xml:id="c016L07" type="column" n="L07">ト雖氏眼焮衝ヲ發見スルヿ稀ニ〆多クハ患者</ab>
+<ab xml:id="c016L07" type="column" n="L07">ト<unclear>雖</unclear>氏眼焮衝ヲ發見スルヿ稀ニメ多クハ患者</ab>
 <ab xml:id="c016L08" type="column" n="L08">幼時ニ於テ已ニ瘰癧性眼焮衝ニ由テ眼目衰弱</ab>
-<ab xml:id="c016L09" type="column" n="L09">スル者梅毒ニ罹ル時之ヲ兼發ス○<unclear>梅毒</unclear>ヲ患フ</ab>
+<ab xml:id="c016L09" type="column" n="L09">スル者梅毒ニ罹ル時之ヲ兼發ス○<unclear>梅毒</unclear>ヲ患カ</ab>
 <ab xml:id="c016L10" type="column" n="L10">者ハ痛風ト同シク血液悪性トナルカ故ニ亦痛</ab>
 <pb n="017" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/16"/>
 <ab xml:id="c017R01" type="column" n="R01">風眼焮衝ノ如ク眼目諸部侵襲ス常通角膜ニ始</ab>
-<ab xml:id="c017R02" type="column" n="R02">リ多クハ同時結膜鞏膜水晶嚢及<unclear>水晶</unclear>液網膜</ab>
-<ab xml:id="c017R03" type="column" n="R03">焮衝ス○角膜曇晴トナルヿ非常ニ早ク〆角膜</ab>
+<ab xml:id="c017R02" type="column" n="R02">リ夛クハ同時結膜鞏膜水晶嚢及<unclear>水晶</unclear>液網膜</ab>
+<ab xml:id="c017R03" type="column" n="R03">焮衝ス○角膜曇晴トナルヿ非常ニ早クメ角膜</ab>
 <ab xml:id="c017R04" type="column" n="R04">乾枯セシ角ノ如ク見ヘ却テ其質ハ軟弱トナル○</ab>
-<ab xml:id="c017R05" type="column" n="R05">眼ノ毛様体焮衝スルヿ速ニ〆虹彩ニ延及シ遂</ab>
+<ab xml:id="c017R05" type="column" n="R05">眼ノ毛様体焮衝スルヿ速ニメ虹彩ニ延及シ遂</ab>
 <ab xml:id="c017R06" type="column" n="R06">ニ膿潰ニ変シ眼目ヲ荒襲ス或ハ虹彩ノ脱出ニ</ab>
 <ab xml:id="c017R07" type="column" n="R07">至ル者アリ</ab>
 <ab xml:id="c017R08" type="column" n="R08">○此眼焮衝ハ下ノ第四症ニ比スレハ経過緩慢</ab>
-<ab xml:id="c017R09" type="column" n="R09">ニ〆疼痛ヲ兼子其疼痛定時アツテ夜間最<hi rend="bracketed">モ</hi>甚</ab>
-<ab xml:id="c017R10" type="column" n="R10">シク刺スカ如クニ〆眼窠ノ周囲近傍ノ諸骨根</ab>
+<ab xml:id="c017R09" type="column" n="R09">ニメ疼痛ヲ兼子其疼痛定時アツテ夜間最氏甚</ab>
+<ab xml:id="c017R10" type="column" n="R10">シク刺スカ如クニメ眼窠ノ周囲近傍ノ諸骨根</ab>
 <ab xml:id="c017L01" type="column" n="L01">等ヨリ眼中ニ波及ス○羞明流涙角膜及ヒ紅彩</ab>
 <ab xml:id="c017L02" type="column" n="L02">ノ焮衝ヲ此症ノ主證トス</ab>
 <ab xml:id="c017L03" type="column" n="L03"><hi rend="bracketed">預後</hi></ab>
@@ -308,45 +308,45 @@
 <ab xml:id="c017L10" type="column" n="L10">ヲ加ヘ微温ニナシ撒糸ニ蘸シ眼目ヲ蒸湿シ又</ab>
 <pb n="018" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/17"/>
 <ab xml:id="c018R01" type="column" n="R01">眼ノ周囲眉毛ノ部ニ左ノ軟膏ヲ摩擦ス</ab>
-<ab xml:id="c018R02" type="column" n="R02">水銀軟膏<hi rend="bracketed">二｜了</hi>　阿芙蓉越幾私<hi rend="bracketed">十｜ム</hi>菲<unclear>波斯</unclear>越幾斯</ab>
-<ab xml:id="c018R03" type="column" n="R03"><hi rend="bracketed">一｜匁</hi>右毫ヲ以テ研磨混和シ膏ニ方テ<unclear>黎豆</unclear>大ヲトリ</ab>
-<ab xml:id="c018R04" type="column" n="R04">用ユ○紅彩已ニ疾患ヲ受ル者ハ菲沃斯葉葛若</ab>
+<ab xml:id="c018R02" type="column" n="R02">水銀軟膏<hi rend="bracketed">二｜了</hi>　阿芙蓉越幾私<hi rend="bracketed">十｜ム</hi>菲<unclear>沃斯</unclear>越幾斯</ab>
+<ab xml:id="c018R03" type="column" n="R03"><hi rend="bracketed">一｜匁</hi>右<unclear>毫</unclear>ヲ以テ研磨混和シ膏ニ方テ梨豆大ヲトリ</ab>
+<ab xml:id="c018R04" type="column" n="R04">用ユ○紅彩已ニ疾患ヲ受ル者ハ菲沃斯葉莨菪</ab>
 <ab xml:id="c018R05" type="column" n="R05">ノ蒸湯ヲ施ス<hi rend="bracketed">紅彩焮衝ノ条｜ヲ参考スヘシ</hi></ab>
 <ab xml:id="c018R06" type="column" n="R06"><hi rend="bracketed">第二</hi>変形症徴毒眼焮衝此症ハ前症ノ如キ劇烈</ab>
 <ab xml:id="c018R07" type="column" n="R07">ノ見症ヲ顯スヿナク角膜曇暗トナリ定時ヲ以</ab>
 <ab xml:id="c018R08" type="column" n="R08">テ咽喉陰部等ノ皮膚剥脱シ又夜間骨痛里<hi rend="bracketed">リ</hi>仙<hi rend="bracketed">セン</hi></ab>
-<ab xml:id="c018R09" type="column" n="R09">設<hi rend="bracketed">セ</hi>肟<hi rend="bracketed">ヒ</hi>里<hi rend="bracketed">リ</hi>微尓蘭<hi rend="bracketed">里仙設レハ苦設肟里ハ徴毒ノ義｜ウイルランレハ人名<hi rend="bracketed">看</hi>按スルニ徴毒</hi></ab>
-<ab xml:id="c018R10" type="column" n="R10"><hi rend="bracketed">性皮膚病ニ〆癬状トナリ或ハ｜皮膚ニ發疹スルノ妄ナランカ</hi>等ノ如キ変形梅毒</ab>
+<ab xml:id="c018R09" type="column" n="R09">設<hi rend="bracketed">セ</hi>肟<hi rend="bracketed">ヒ</hi>里<hi rend="bracketed">リ</hi>微尓蘭<hi rend="bracketed">里仙設レハ苦設肟里ハ徴毒ノ義｜ウイルランレハ人名<hi rend="bracketed"><unclear>看</unclear></hi>按スルニ徴毒</hi></ab>
+<ab xml:id="c018R10" type="column" n="R10"><hi rend="bracketed">性皮膚病ニメ癬状トナリ或ハ｜皮膚ニ發疹スルノ妄ナランカ</hi>等ノ如キ変形梅毒</ab>
 <ab xml:id="c018L01" type="column" n="L01">ノ症ヲ患フルモノナリ</ab>
 <ab xml:id="c018L02" type="column" n="L02"><hi rend="bracketed">治法</hi></ab>
-<ab xml:id="c018L03" type="column" n="L03">強健ノ者ハ魯鳥氏<gap reason="illegible"/>ノ摩擦法良効アリ然レ</ab>
-<ab xml:id="c018L04" type="column" n="L04">氏此ノ如キ症ニハ下剤ヲ兼用ス可テス虚弱ノ</ab>
-<ab xml:id="c018L05" type="column" n="L05">者ハ幾那阿芙蓉等ヲ内服セシメ朱汞水ニ阿芙</ab>
+<ab xml:id="c018L03" type="column" n="L03">強健ノ者ハ魯鳥氏囗ノ摩擦法良効アリ然レ</ab>
+<ab xml:id="c018L04" type="column" n="L04">氏此ノ如キ症ニハ下剤ヲ兼用ス可ラス虚弱ノ</ab>
+<ab xml:id="c018L05" type="column" n="L05">者ハ幾那阿芙蓉等ヲ内服セシメ外汞水ニ阿芙</ab>
 <ab xml:id="c018L06" type="column" n="L06">蓉ヲ和シテ外用シ又水銀膏ヲ摩擦ス</ab>
 <ab xml:id="c018L07" type="column" n="L07"><hi rend="bracketed">第三</hi>痳疾ノ液ヲ直下ニ眼目ニ觸テ發スル眼焮</ab>
 <ab xml:id="c018L08" type="column" n="L08">衝ナリ</ab>
 <ab xml:id="c018L09" type="column" n="L09"><hi rend="bracketed">徴候</hi></ab>
-<ab xml:id="c018L10" type="column" n="L10">眼赤色トナリ焮灼シ痳疾ニ同シキ粘液ヲ饒多</ab>
+<ab xml:id="c018L10" type="column" n="L10">眼赤色トナリ焮灼シ痳疾ニ同シキ粘液ヲ饒夛</ab>
 <pb n="019" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/18"/>
 <ab xml:id="c019R01" type="column" n="R01">ニ流出ス是ヲ真ノ眼痳ト名ク○淋病ノ患者漏</ab>
 <ab xml:id="c019R02" type="column" n="R02">出ノ液ニ觸レシ手ヲ洗フヿナク眼<unclear>瞼ヲ</unclear>摩擦シ</ab>
 <ab xml:id="c019R03" type="column" n="R03">又外科家痳疾ノ患者ヲ療シ其毒ニ染シ手ヲ眼</ab>
 <ab xml:id="c019R04" type="column" n="R04">ニ觸ルヽ等ニ由テ此症ヲ發ス</ab>
 <ab xml:id="c019R05" type="column" n="R05"><hi rend="bracketed">治法</hi></ab>
-<ab xml:id="c019R06" type="column" n="R06">此眼焮衝ヲ發スル否ヤ直ニ微温朱汞ヲ以テ蒸</ab>
+<ab xml:id="c019R06" type="column" n="R06">此眼焮衝ヲ發スル否ヤ直ニ微温外汞ヲ以テ蒸</ab>
 <ab xml:id="c019R07" type="column" n="R07">湿シ尓后鉛糖水ヲ外用スル時ハ病悪性トナル</ab>
 <ab xml:id="c019R08" type="column" n="R08">ヿナシ此二方倶ニ阿芙蓉丁幾剤ヲ加ヘ用ベシ</ab>
 <ab xml:id="c019R09" type="column" n="R09"><hi rend="bracketed">第四</hi>淋疾轉移眼焮衝此症ハ勿論喩ヘ軽易ノ症</ab>
-<ab xml:id="c019R10" type="column" n="R10">タリト雖モ近ク淋疾ヲ患ヘ素ヨリ体質虚弱ナ</ab>
-<ab xml:id="c019L01" type="column" n="L01">ル者ニ於テノミ發現シ険悪危劇ニ〆八日間ニ眼</ab>
+<ab xml:id="c019R10" type="column" n="R10">タリト<unclear>雖</unclear>モ近ク淋疾ヲ患ヘ素ヨリ体質虚弱ナ</ab>
+<ab xml:id="c019L01" type="column" n="L01">ル者ニ於テノミ發現シ険悪危劇ニメ八日間ニ眼</ab>
 <ab xml:id="c019L02" type="column" n="L02">球ヲ潰破スルニ至ルヿアリ陰部ヲ寒洗シ或ハ</ab>
-<ab xml:id="c019L03" type="column" n="L03">菲薄ノ腰衣ヲ用ヒテ下体ヲ冒寒セシメ或ハ大</ab>
+<ab xml:id="c019L03" type="column" n="L03">菲薄ノ腰衣ヲ用ヒテ下体ヲ冒寒セシメ或ハ冬</ab>
 <ab xml:id="c019L04" type="column" n="L04">熱ノ夏時雨降ニ由テ俄ニ寒冷トナル等ノ諸</ab>
 <ab xml:id="c019L05" type="column" n="L05">件誘因トナリ淋疾ヲ変革セシメ眼目ニ轉移ス</ab>
 <ab xml:id="c019L06" type="column" n="L06">ルニ由テ此眼焮衝ヲ發ス</ab>
 <ab xml:id="c019L07" type="column" n="L07"><hi rend="bracketed">證候</hi></ab>
 <ab xml:id="c019L08" type="column" n="L08">○其症始メ眼瞼ノ結膜及ヒ角膜ニ焮衝ヲ現シ</ab>
-<ab xml:id="c019L09" type="column" n="L09">粘液ヲ分泌スルヿ夥シク結膜速ニ<gap reason="illegible"/><unclear>貫</unclear>ナル水</ab>
+<ab xml:id="c019L09" type="column" n="L09">粘液ヲ分泌スルヿ夥シク結膜速ニ<gap reason="illegible"/><unclear>寛</unclear>ナル水</ab>
 <ab xml:id="c019L10" type="column" n="L10">泡状ニ腫脹ス虹彩及ヒ角膜焮衝潰瘍トナリ其</ab>
 <pb n="020" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/19"/>
 <ab xml:id="c020R01" type="column" n="R01">部ヲ鑿徹スルニ由テ紅彩迸出シ或ハ水様液渾</ab>
@@ -356,7 +356,7 @@
 <ab xml:id="c020R05" type="column" n="R05"><hi rend="bracketed">治法</hi></ab>
 <ab xml:id="c020R06" type="column" n="R06">往時ハ已ニ虚弱ノ者ニ發スル病ナルヲ察セス</ab>
 <ab xml:id="c020R07" type="column" n="R07">刺絡水蛭防焮剤或ハ単ニ水銀剤ヲ用ヒテ病勢</ab>
-<ab xml:id="c020R08" type="column" n="R08">折キ之ヲ療セン卜欲セルニ由テ皆不幸ニ陥テ</ab>
+<ab xml:id="c020R08" type="column" n="R08">折キ之ヲ療セント欲セルニ由テ皆不幸ニ陥テ</ab>
 <ab xml:id="c020R09" type="column" n="R09">シム○当今之ヲ救療スヘキ方法左ノ如シ</ab>
 <ab xml:id="c020R10" type="column" n="R10"><hi rend="bracketed">元</hi>的<hi rend="bracketed">テ</hi>倍<hi rend="bracketed">ハイ</hi>加<hi rend="bracketed">カ</hi>丁幾単味ヲ取リ茶匙或ハ小水銃ヲ以</ab>
 <ab xml:id="c020L01" type="column" n="L01">テ二三密担多毎ニ眼中ニ注射ス之ヲ用ヒテ疼</ab>
@@ -365,9 +365,9 @@
 <ab xml:id="c020L04" type="column" n="L04"><hi rend="bracketed">亨</hi>前ノ方法ヲ施スノ間ニ菲沃斯葉莨菪ノ蒸剤</ab>
 <ab xml:id="c020L05" type="column" n="L05">ヲ用ヒ或ハ莨菪微温溶剤ヲ以テ蒸スル等ハ虹</ab>
 <ab xml:id="c020L06" type="column" n="L06">彩ノ焮衝ヲ防クノ良法トス○腫脹及ヒ粘液分</ab>
-<ab xml:id="c020L07" type="column" n="L07">泌減スルキハ皓礬<hi rend="bracketed">半｜了</hi>ヲ蒸餾水<hi rend="bracketed">四｜了</hi>ニ溶シ没薬丁</ab>
+<ab xml:id="c020L07" type="column" n="L07">泌減スル片ハ皓礬<hi rend="bracketed">半｜了</hi>ヲ蒸餾水<hi rend="bracketed">四｜了</hi>ニ溶シ没薬丁</ab>
 <ab xml:id="c020L08" type="column" n="L08">幾ヲ加ヘ前ノ如キ外用ス</ab>
-<ab xml:id="c020L09" type="column" n="L09"><hi rend="bracketed">利</hi>初メ<unclear>纈</unclear>草泥葛根ノ浸剤ニ民垤列<unclear>利</unclear>精ヲ加ヘ</ab>
+<ab xml:id="c020L09" type="column" n="L09"><hi rend="bracketed">利</hi>初メ纈草泥葛根ノ浸剤ニ民垤列<unclear>利</unclear>精ヲ加ヘ</ab>
 <ab xml:id="c020L10" type="column" n="L10">テ内服セシメ尓後幾那塩幾那煎葡萄酒良性ノ</ab>
 <pb n="021" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/20"/>
 <ab xml:id="c021R01" type="column" n="R01">〓</ab>
@@ -391,11 +391,11 @@
 <ab xml:id="c021L09" type="column" n="L09">〓</ab>
 <ab xml:id="c021L10" type="column" n="L10">〓</ab>
 <pb n="022" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/21"/>
-<ab xml:id="c022R01" type="column" n="R01"><hi rend="bracketed">慢性症</hi>ハ危険ニ非スト雖氏頑強ニ〆眼中赤色</ab>
+<ab xml:id="c022R01" type="column" n="R01"><hi rend="bracketed">慢性症</hi>ハ危険ニ非スト<unclear>雖</unclear>氏頑強ニメ眼中赤色</ab>
 <ab xml:id="c022R02" type="column" n="R02">トナリ恰モ静脈腫ノ如ク結膜甚シ<unclear>ク</unclear>腫脹シ遂</ab>
 <ab xml:id="c022R03" type="column" n="R03">ニ眼瞼外反至ルヿ少ナカラス概メ言ヘハ甚タ</ab>
-<ab xml:id="c022R04" type="column" n="R04">煩ワシク〆月経来ル毎ニ諸症旺盛トナルニ由</ab>
-<ab xml:id="c022R05" type="column" n="R05">テ凡ソ四週毎ニ之ニ苦シミ又月至止ムキト雖</ab>
+<ab xml:id="c022R04" type="column" n="R04">煩ワシクメ月経来ル毎ニ諸症旺盛トナルニ由</ab>
+<ab xml:id="c022R05" type="column" n="R05">テ凡ソ四週毎ニ之ニ苦シミ又月至止ム片ト<unclear>雖</unclear></ab>
 <ab xml:id="c022R06" type="column" n="R06">氏諸症少シク減退スルノミニテ全ク恢復スル</ab>
 <ab xml:id="c022R07" type="column" n="R07">ヿ無レ</ab>
 <ab xml:id="c022R08" type="column" n="R08"><hi rend="bracketed">治法</hi></ab>
@@ -403,13 +403,13 @@
 <ab xml:id="c022R10" type="column" n="R10">湿法ヲ行ヒ静脈腫ヲ乱刺シ又諸症旺盛ノ時ニ</ab>
 <ab xml:id="c022L01" type="column" n="L01">方テハ水蛭ヲ貼ス</ab>
 <ab xml:id="c022L02" type="column" n="L02">痔疾眼焮衝</ab>
-<ab xml:id="c022L03" type="column" n="L03">此症ハ経閉眼焮衝ト委似〆其症ノ如ク急性ア</ab>
-<ab xml:id="c022L04" type="column" n="L04">ラス且ツ之ニ罹ルヿ最モ稀ナリ○<unclear>朽謨</unclear>氏ハ千</ab>
+<ab xml:id="c022L03" type="column" n="L03">此症ハ経閉眼焮衝ト委似メ其症ノ如ク急性ア</ab>
+<ab xml:id="c022L04" type="column" n="L04">ラス且ツ之ニ罹ルヿ最モ稀ナリ○<unclear>肪謨</unclear>氏ハ十</ab>
 <ab xml:id="c022L05" type="column" n="L05">八百十年至テ更ニ此症ヲ見ス其後十四年間ノ</ab>
-<ab xml:id="c022L06" type="column" n="L06">治療中ニ唯一人ヲ見ルト云フ其人時ト〆ハ月</ab>
-<ab xml:id="c022L07" type="column" n="L07">夜業ヲ営ミ時ト〆ハ終夜放逸ニ耽リタル痔疾</ab>
+<ab xml:id="c022L06" type="column" n="L06">治療中ニ唯一人ヲ見ルト云フ其人時トメハ月</ab>
+<ab xml:id="c022L07" type="column" n="L07">夜業ヲ営ミ時トメハ終夜放逸ニ耽リタル痔疾</ab>
 <ab xml:id="c022L08" type="column" n="L08">家ナリ○学術ヲ勉強スル者履匠博変ヲ好ム人</ab>
-<ab xml:id="c022L09" type="column" n="L09">等ハ光輝ニ向テ。視力ヲ費スト甚<unclear>タ</unclear>シク眼目</ab>
+<ab xml:id="c022L09" type="column" n="L09">等ハ光輝ニ向テ。頗力ヲ費スト甚<unclear>タ</unclear>シク眼目</ab>
 <ab xml:id="c022L10" type="column" n="L10">疲労シ尚且ツ冒寒スルニ由テ多ク此症ニ罹ナ<hi rend="bracketed">リ</hi></ab>
 <pb n="023" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/22"/>
 <ab xml:id="c023R01" type="column" n="R01"><hi rend="bracketed">治法</hi></ab>
@@ -422,60 +422,60 @@
 <ab xml:id="c023R08" type="column" n="R08">ナルナリ</ab>
 <ab xml:id="c023R09" type="column" n="R09"><hi rend="bracketed">治法</hi></ab>
 <ab xml:id="c023R10" type="column" n="R10">緩下剤ヲ用ヒ頭部ヲ寒罨シ二三。ニ一次脚浴ヲ</ab>
-<ab xml:id="c023L01" type="column" n="L01">行ヒ又微量ノ汞ヲ内服セシムルキハ容易ニ消</ab>
+<ab xml:id="c023L01" type="column" n="L01">行ヒ又微量ノ汞ヲ内服セシムル片ハ容易ニ消</ab>
 <ab xml:id="c023L02" type="column" n="L02">散ス○然レ氏慢性症トナリ八日間ニ消散セサ</ab>
 <ab xml:id="c023L03" type="column" n="L03">ル者ハ其基原ヲ瘰癧疾ニ資ル者ナルニ由テ瘰</ab>
 <ab xml:id="c023L04" type="column" n="L04">癧眼焮衝ノ治法ヲ施スベシ</ab>
 <ab xml:id="c023L05" type="column" n="L05">初生眼焮衝</ab>
 <ab xml:id="c023L06" type="column" n="L06">此症ハ痘毒焮衝ニ似テ小児ノ眼瞼及ヒ眼球焮</ab>
-<ab xml:id="c023L07" type="column" n="L07">衝中ノ尤モ険症ニ〆眼瞼眼球倶ニ焮衝夥ク粘</ab>
-<ab xml:id="c023L08" type="column" n="L08">液ヲ流出シ其色黄様ニ〆緑且ツ血ヲ交ヘ兼テ</ab>
+<ab xml:id="c023L07" type="column" n="L07">衝中ノ尤モ険症ニメ眼瞼眼球倶ニ焮衝夥ク粘</ab>
+<ab xml:id="c023L08" type="column" n="L08">液ヲ流出シ其色黄様ニメ緑且ツ血ヲ交ヘ兼テ</ab>
 <ab xml:id="c023L09" type="column" n="L09">鵞口瘡ヲ現ハス此ノ如キハ険悪ノ症ヲ顯ハス</ab>
-<ab xml:id="c023L10" type="column" n="L10">ニ至テハ唯治療宜シキヲ得且ツ其時ヲ失ナリ</ab>
+<ab xml:id="c023L10" type="column" n="L10">ニ至テハ唯治療宜シキヲ得且リ其時ヲ失ナリ</ab>
 <pb n="024" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/23"/>
 <ab xml:id="c024R01" type="column" n="R01">サル者ノミ救フヿヲ得ヘキナリ</ab>
 <ab xml:id="c024R02" type="column" n="R02"><hi rend="bracketed">徴候及経過</hi></ab>
 <ab xml:id="c024R03" type="column" n="R03">初生児ハ善ク眼ノ感惕ヲウクルヿアルカ故ニ</ab>
 <ab xml:id="c024R04" type="column" n="R04">真焮衝ト其感惕症ヲ区別スルヲ緊要トス</ab>
-<ab xml:id="c024R05" type="column" n="R05"><hi rend="bracketed">第一</hi>此症ハ分娩後第五日ヨリ第三週ノ間ニ於</ab>
+<ab xml:id="c024R05" type="column" n="R05"><hi rend="bracketed">第二</hi>此症ハ分娩後第五日ヨリ第三週ノ間ニ於</ab>
 <ab xml:id="c024R06" type="column" n="R06">テ初メ一眼ニ發シ二三日ヲ過キテ復タ他眼ニ</ab>
 <ab xml:id="c024R07" type="column" n="R07">及フ者ナリ○此症ハ棄子舘<hi rend="bracketed">捨子ヲヒロフテ撫育｜スル處ヲ云フナリ</hi>殊</ab>
-<ab xml:id="c024R08" type="column" n="R08">ニ拂郎密<hi rend="bracketed">按スルニ拂郎密｜ノ棄子舘ヲ云フ</hi>ニ於テ多シ都府ノ如</ab>
-<ab xml:id="c024R09" type="column" n="R09">キハ之ヲ發スルヿ稀ニ〆唯摂生清潔ナラサル</ab>
+<ab xml:id="c024R08" type="column" n="R08">ニ拂郎密<hi rend="bracketed">按スルニ拂郎密｜ノ棄子舘ヲ云フ</hi>ニ於テ夛シ都府ノ如</ab>
+<ab xml:id="c024R09" type="column" n="R09">キハ之ヲ發スルヿ稀ニメ唯摂生清潔ナラサル</ab>
 <ab xml:id="c024R10" type="column" n="R10">ノ者ノミニ罹ルヿアリ</ab>
 <ab xml:id="c024L01" type="column" n="L01"><hi rend="bracketed">第二</hi>此症ヲ發スルヤ眼目赤色トナリ羞明甚タ</ab>
 <ab xml:id="c024L02" type="column" n="L02">シク眼瞼腫脹シ迷僕謨腺粘液ヲ分泌スルヿ饒</ab>
-<ab xml:id="c024L03" type="column" n="L03">多ニ〆睡中眼瞼ヲ閉着セシム○眼ノ括約筋弛</ab>
+<ab xml:id="c024L03" type="column" n="L03">多ニメ睡中眼瞼ヲ閉着セシム○眼ノ括約筋弛</ab>
 <ab xml:id="c024L04" type="column" n="L04">緩スルヲ以テ上瞼懸垂シ強テ之ヲ啓ケハ外反</ab>
 <ab xml:id="c024L05" type="column" n="L05">シ其眼球ニ黄膿様ノ者ヲ被覆ス</ab>
 <ab xml:id="c024L06" type="column" n="L06"><hi rend="bracketed">第三</hi>已ニ粘液ヲ流出スルヿ数日若シクハ数週</ab>
-<ab xml:id="c024L07" type="column" n="L07">ヲ経ルノ后發熱〆穏静ナラス屢ミ啼唬シ又鞏</ab>
+<ab xml:id="c024L07" type="column" n="L07">ヲ経ルノ后發熱メ穏静ナラス屢ヽ啼唬シ又鞏</ab>
 <ab xml:id="c024L08" type="column" n="L08">膜ニ焮衝ヲ發シ遂ニ潰瘍ニ変シ虹彩及ヒ水晶</ab>
-<ab xml:id="c024L09" type="column" n="L09">液脱出シ眼球全ク膿潰破烈〆終ニ労瘵ニ陥入</ab>
-<ab xml:id="c024L10" type="column" n="L10">ス○軽症ニ〆幸ヒニ恢復ヲ得ルモ角膜醫角膜</ab>
+<ab xml:id="c024L09" type="column" n="L09">液脱出シ眼球全ク膿潰破烈メ終ニ労瘵ニ陥入</ab>
+<ab xml:id="c024L10" type="column" n="L10">ス○軽症ニメ幸ヒニ恢復ヲ得ルモ角膜翳角膜</ab>
 <pb n="025" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/24"/>
 <ab xml:id="c025R01" type="column" n="R01">蒲萄腫孔縮小等ヲ遺ス者アリ○此症ハ初メニ</ab>
 <ab xml:id="c025R02" type="column" n="R02">於テハ全身ヲ浸カスヿ劇シカラサルカ如シト</ab>
-<ab xml:id="c025R03" type="column" n="R03">雖氏遂ニ羸痩シ労瘵熱ヲ發〆斃ルヿ多シトス</ab>
+<ab xml:id="c025R03" type="column" n="R03"><unclear>雖</unclear>氏遂ニ羸痩シ労瘵熱ヲ發メ斃ルヿ夛シトス</ab>
 <ab xml:id="c025R04" type="column" n="R04"><hi rend="bracketed">誘因</hi></ab>
 <ab xml:id="c025R05" type="column" n="R05">分娩后直チニ劇シキ光輝ニ觸レシメ又ハ母ノ</ab>
 <ab xml:id="c025R06" type="column" n="R06">白帯下寒冷湿潤ノ気卑湿ノ居室身体ノ不潔</ab>
-<ab xml:id="c025R07" type="column" n="R07">粗穢ノ處ニカ置一種ノ傳染毒殊ニ棄子舘ニ於ケ</ab>
+<ab xml:id="c025R07" type="column" n="R07">粗稚ノ処ニカ置一種ノ傳染毒殊ニ棄子館ニ於ケ</ab>
 <ab xml:id="c025R08" type="column" n="R08">ル傳染毒等之ニ属ス○律和多各体格強硬ノ小児</ab>
 <ab xml:id="c025R09" type="column" n="R09">之ノ素因ヲ有スト云フ代<hi rend="bracketed">サ</hi>尓<hi rend="bracketed">ル</hi>的<hi rend="bracketed">テ</hi>児<hi rend="bracketed">ル</hi>各ハ瘰癧質ニ</ab>
-<ab xml:id="c025R10" type="column" n="R10">〆虚弱ノ小児之ノ素因ヲ胎スト云ヘリ</ab>
+<ab xml:id="c025R10" type="column" n="R10">メ虚弱ノ小児之ノ素因ヲ胎スト云ヘリ</ab>
 <ab xml:id="c025L01" type="column" n="L01"><hi rend="bracketed">治法</hi></ab>
 <ab xml:id="c025L02" type="column" n="L02">身体羸痩セス且ツ悪液質ニ非ラサル者ニ於テ</ab>
-<ab xml:id="c025L03" type="column" n="L03">ハ速時ニ有力ノ療法ヲ行フキハ疾八日ノ間ニ</ab>
+<ab xml:id="c025L03" type="column" n="L03">ハ速時ニ有力ノ療法ヲ行フ片ハ疾八日ノ間ニ</ab>
 <ab xml:id="c025L04" type="column" n="L04">消散スシカラサレハ三四週稽畄ス此症ニハ良</ab>
 <ab xml:id="c025L05" type="column" n="L05">徴ナリ</ab>
 <ab xml:id="c025L06" type="column" n="L06"><hi rend="bracketed">第一</hi>疾ノ初メニ於テハ左ノ剤ヲ眼中ニ注射シ</ab>
 <ab xml:id="c025L07" type="column" n="L07">又布巾ニ蘸眼ノ周囲ヲ蒸湿ノ偉効アリ</ab>
-<ab xml:id="c025L08" type="column" n="L08">朱汞<hi rend="bracketed">一｜ム</hi>　蒸餾水<hi rend="bracketed">六｜了</hi>　阿芙蓉水製越幾斯<hi rend="bracketed">二十｜ム</hi></ab>
+<ab xml:id="c025L08" type="column" n="L08">外汞<hi rend="bracketed">一｜ム</hi>　蒸餾水<hi rend="bracketed">六｜了</hi>　阿芙蓉水製越幾斯<hi rend="bracketed">二十｜ム</hi></ab>
 <ab xml:id="c025L09" type="column" n="L09">右調匀シ用ユルニ臨テ一食匙ヲ取リ煖ノ備</ab>
 <ab xml:id="c025L10" type="column" n="L10">用ス</ab>
 <pb n="026" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/25"/>
-<ab xml:id="c026R01" type="column" n="R01"><hi rend="bracketed">第二</hi>右ノ剤刺衝撥進セシ皮膚ヲ刺戟スルニ</ab>
+<ab xml:id="c026R01" type="column" n="R01"><hi rend="bracketed">第二</hi>右ノ剤刺衝機ヲ進セシ皮膚ヲ刺戟スルニ</ab>
 <ab xml:id="c026R02" type="column" n="R02">由テ眼目甚シク赤色トナルヿアリ然ルカ如キ</ab>
 <ab xml:id="c026R03" type="column" n="R03">ハ二日間之ヲ休止シ左ノ剤ヲ把リ微温ニナシ</ab>
 <ab xml:id="c026R04" type="column" n="R04">蒸湿スベシ</ab>
@@ -487,7 +487,7 @@
 <ab xml:id="c026R10" type="column" n="R10">粘液ヲ減去スヘシ○又身体ヲ清潔ニシ室内ノ</ab>
 <ab xml:id="c026L01" type="column" n="L01">気ヲ清浄ニシ光輝ヲ避ケ暗室ニ住セシム可シ</ab>
 <ab xml:id="c026L02" type="column" n="L02"><hi rend="bracketed">第五</hi>此症始メニ於テハ眼膏薬妄害アリ然レ氏</ab>
-<ab xml:id="c026L03" type="column" n="L03">已ニ数週ヲ経幾那煎ヲ外用〆餘焮ノ症消散セ</ab>
+<ab xml:id="c026L03" type="column" n="L03">已ニ数週ヲ経幾那煎ヲ外用メ餘焰ノ症消散セ</ab>
 <ab xml:id="c026L04" type="column" n="L04">サル者ニハ白降汞ニ家猪脂ヲ和シ眼膏トナシ</ab>
 <ab xml:id="c026L05" type="column" n="L05">用ヒテ良効アリ</ab>
 <ab xml:id="c026L06" type="column" n="L06">大黄舎利別<hi rend="bracketed">一｜了</hi>桂露水<hi rend="bracketed">一｜了</hi>麻倔涅失亜<hi rend="bracketed">十｜ム</hi></ab>
@@ -496,21 +496,21 @@
 <ab xml:id="c026L09" type="column" n="L09">良効ヲ奏ス</ab>
 <ab xml:id="c026L10" type="column" n="L10"><hi rend="bracketed">第七</hi>眼瞼ノ焮衝眼球ニ及ヒ鞏膜ニ赤色ヲ顯ワシ</ab>
 <pb n="027" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/26"/>
-<ab xml:id="c027R01" type="column" n="R01">角膜曇暗トナリ身体健康ニ〆發病ヨリ八日ヲ</ab>
+<ab xml:id="c027R01" type="column" n="R01">角膜曇暗トナリ身体健康ニメ發病ヨリ八日ヲ</ab>
 <ab xml:id="c027R02" type="column" n="R02">経サル者ハ水蛭二三條ヲ置キ尓后升汞加阿芙</ab>
 <ab xml:id="c027R03" type="column" n="R03">蓉ノ溶剤ヲ用ヒ終リ<unclear>ニ</unclear>至リ左ノ剤ヲ更換シ施</ab>
 <ab xml:id="c027R04" type="column" n="R04">スベシ</ab>
 <ab xml:id="c027R05" type="column" n="R05">皓礬<hi rend="bracketed">三｜ム</hi>　玫瑰水　接骨木花水<hi rend="bracketed">各一｜了半</hi>　右混和温用<hi rend="bracketed">ス</hi></ab>
 <ab xml:id="c027R06" type="column" n="R06"><hi rend="bracketed">又方</hi>　<hi rend="bracketed">ラビット</hi>　<hi rend="bracketed">ヂヒニキュム</hi>　<hi rend="bracketed">マーリユキ子</hi></ab>
 <ab xml:id="c027R07" type="column" n="R07"><hi rend="bracketed">ハデチー</hi><hi rend="bracketed">六ム｜未詳</hi>　<hi rend="bracketed">蒸餾水</hi><hi rend="bracketed">四｜了</hi>　<hi rend="bracketed">亜刺比亜漿</hi><hi rend="bracketed">半｜了</hi>　<hi rend="bracketed">舎</hi></ab>
-<ab xml:id="c027R08" type="column" n="R08"><hi rend="bracketed">竜阿芙蓉</hi><hi rend="bracketed">一｜了</hi>　右混和供用</ab>
-<ab xml:id="c027R09" type="column" n="R09"><hi rend="bracketed">第八</hi>大黄ヱノ倔涅失ノ下剤及ヒ甘汞金硫黄ノ合</ab>
-<ab xml:id="c027R10" type="column" n="R10">剤芫菁等ヲ此症ニ称誉スル者多シト雖斯ノ</ab>
+<ab xml:id="c027R08" type="column" n="R08"><hi rend="bracketed">電阿芙蓉</hi><hi rend="bracketed">一｜了</hi>　右混和供用</ab>
+<ab xml:id="c027R09" type="column" n="R09"><hi rend="bracketed">第八</hi>大黄ユノ倔涅失ノ下剤及ヒ甘汞金硫黄ノ合</ab>
+<ab xml:id="c027R10" type="column" n="R10">剤芫菁等ヲ此症ニ称誉スル者夛シト<unclear>雖</unclear>氏斯ノ</ab>
 <ab xml:id="c027L01" type="column" n="L01">諸法初生児ニ適当セズ</ab>
 <ab xml:id="c027L02" type="column" n="L02"><hi rend="bracketed">第九</hi>眼目ヲ粗暴ニ牽製スルニ由テ眼瞼外反ス</ab>
 <ab xml:id="c027L03" type="column" n="L03">ル者ハ其内面ニ阿芙蓉液ヲ塗リ意ヲ用ヒテ手</ab>
 <ab xml:id="c027L04" type="column" n="L04">術ヲ行ヒ再ヒ常然ノ位置ニ復サシムベシ<hi rend="bracketed">眼瞼｜内及</hi></ab>
-<ab xml:id="c027L05" type="column" n="L05"><hi rend="bracketed">ニ非ラサレハ前後ノ文穏ニ解シ難シト雖｜氏元書ニ従テ此ノ如ク譯ス猶考ヘシ<hi rend="bracketed">養</hi></hi></ab>
+<ab xml:id="c027L05" type="column" n="L05"><hi rend="bracketed">ニ非ラサレハ前後ノ文穏ニ解シ難シト<unclear>雖</unclear>｜氏元書ニ従テ此ノ如ク譯ス猶考ヘシ<hi rend="bracketed">養</hi></hi></ab>
 <ab xml:id="c027L06" type="column" n="L06">老人ニ發スル眼焮衝</ab>
 <ab xml:id="c027L07" type="column" n="L07">此症ハ体格弛緩衰弱セシ老人僂广質斯及聖京</ab>
 <ab xml:id="c027L08" type="column" n="L08">倔様眼焮衝ニ罹リ慢性トナリ数月或ハ年餘稽</ab>
@@ -518,61 +518,61 @@
 <ab xml:id="c027L10" type="column" n="L10">者ナリ此症ヲ<hi rend="bracketed">ヲフタルミアセニリスト</hi>名ク</ab>
 <pb n="028" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/27"/>
 <ab xml:id="c028R01" type="column" n="R01"><hi rend="bracketed">治法</hi></ab>
-<ab xml:id="c028R02" type="column" n="R02">初發速ニ聖京倔様及ヒ僂麻質斯眼焮衝ニ適當</ab>
+<ab xml:id="c028R02" type="column" n="R02">初發速ニ聖京倔様及ヒ僂麻質斯眼焮衝ニ適当</ab>
 <ab xml:id="c028R03" type="column" n="R03">スル方法ヲ行ヒ此症<unclear>ヲ</unclear>防クベシ○疾已ニ慢性</ab>
-<ab xml:id="c028R04" type="column" n="R04">トナリ眼瞼弛緩〆知覺癡鈍ニナル時ハ消酸</ab>
+<ab xml:id="c028R04" type="column" n="R04">トナリ眼瞼弛緩メ知覺癡頑ニナル片ハ消酸</ab>
 <ab xml:id="c028R05" type="column" n="R05">銀ノ溶劑ニ阿芙蓉ヲ加ヘ。ヤニ膏ニ和シ外用</ab>
 <ab xml:id="c028R06" type="column" n="R06">スヘシ又左ノ軟膏効アリ</ab>
-<ab xml:id="c028R07" type="column" n="R07"><hi rend="bracketed">ケコトブレフ</hi><hi rend="bracketed">未詳按スルニ亞｜鉛花ナルベシ</hi><hi rend="bracketed">皓礬</hi><hi rend="bracketed">一｜ノ半</hi></ab>
-<ab xml:id="c028R08" type="column" n="R08"><hi rend="bracketed">赤求</hi><hi rend="bracketed">六｜分</hi><hi rend="bracketed">家猪脂</hi><hi rend="bracketed">二｜<unclear>ヲ</unclear></hi>右調勻シ眼膏トナシ</ab>
-<ab xml:id="c028R09" type="column" n="R09">兼子テ強壯滋養ノ食餌ヲ与ヘ又眼瞼外反ノ</ab>
+<ab xml:id="c028R07" type="column" n="R07"><hi rend="bracketed">ケコトブレフ</hi><hi rend="bracketed">未詳按スルニ亜｜鉛花ナルベシ</hi><hi rend="bracketed">皓礬</hi><hi rend="bracketed">一ム｜ノ半</hi></ab>
+<ab xml:id="c028R08" type="column" n="R08"><hi rend="bracketed">赤汞</hi><hi rend="bracketed">六｜ム</hi><hi rend="bracketed">家猪脂</hi><hi rend="bracketed">二｜了</hi>右調勻シ眼膏トナシ</ab>
+<ab xml:id="c028R09" type="column" n="R09">兼子テ強壮滋養ノ食餌ヲ与ヘ又眼瞼外反ノ</ab>
 <ab xml:id="c028R10" type="column" n="R10">治法ヲ行フベシ</ab>
 <ab xml:id="c028L01" type="column" n="L01">失苟児倍苦眼焮衝</ab>
 <ab xml:id="c028L02" type="column" n="L02"><hi rend="bracketed">徴候</hi></ab>
 <ab xml:id="c028L03" type="column" n="L03">此症ハ鞏膜ニ菫花ノ如キ赤色ヲ顯ハシ速ニ結</ab>
-<ab xml:id="c028L04" type="column" n="L04">膜ニ延及シ靜脉腫ヲ發シ一種自家ノ羞明ヲ為</ab>
-<ab xml:id="c028L05" type="column" n="L05">シ知覺甚シク〆光輝ヲ羞テ見ルヿ能ハス角膜</ab>
-<ab xml:id="c028L06" type="column" n="L06">速カニ曇暗トナリ屍様ニ變シ虹彩靜脉様ニナリ</ab>
-<ab xml:id="c028L07" type="column" n="L07">突出〆運動セス結膜中及ヒ前室内ニ血液溢出</ab>
-<ab xml:id="c028L08" type="column" n="L08">シ既ニ衰ヘシ視力<unclear>忽</unclear><unclear>亡</unclear>テ全ク失明シ遂ニ角</ab>
-<ab xml:id="c028L09" type="column" n="L09">膜鞏膜等ニ小葡萄腫ヲ發シ尚且鼻口ヨリ出血</ab>
+<ab xml:id="c028L04" type="column" n="L04">膜ニ延及シ静脉腫ヲ發シ一種自家ノ羞明ヲ為</ab>
+<ab xml:id="c028L05" type="column" n="L05">シ知覺甚シクメ光輝ヲ羞テ見ルヿ能ハス角膜</ab>
+<ab xml:id="c028L06" type="column" n="L06">速カニ曇暗トナリ屍様ニ変シ虹彩静脉様ニナリ</ab>
+<ab xml:id="c028L07" type="column" n="L07">突出メ運動セス結膜中及ヒ前室内ニ血液溢出</ab>
+<ab xml:id="c028L08" type="column" n="L08">シ既ニ衰ヘシ視力多<unclear>ク</unclear>至テ全ク失明シ遂ニ角</ab>
+<ab xml:id="c028L09" type="column" n="L09">膜鞏膜等ニ小蒲萄腫ヲ發シ尚且鼻口ヨリ出血</ab>
 <ab xml:id="c028L10" type="column" n="L10">シ其他都テ失苟児倍苦ノ徴候ヲ發見ス</ab>
 <pb n="029" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/28"/>
 <ab xml:id="c029R01" type="column" n="R01"><hi rend="bracketed">治法</hi></ab>
-<ab xml:id="c029R02" type="column" n="R02">都テ矢苟児倍苦ノ療法ニ從ヒ刺戟<hi rend="bracketed">強</hi>壯劑ヲ兼テ</ab>
-<ab xml:id="c029R03" type="column" n="R03">用スベシ此症ハ濕潤<unclear>ノ</unclear>藥劑及ヒ弛力ノ外用劑</ab>
+<ab xml:id="c029R02" type="column" n="R02">都テ矢苟児倍苦ノ療法ニ従ヒ刺戟<hi rend="bracketed">強</hi>壮劑ヲ兼子</ab>
+<ab xml:id="c029R03" type="column" n="R03">用スベシ此症ハ湿潤<unclear>ノ</unclear>藥剤及ヒ弛力ノ外用剤</ab>
 <ab xml:id="c029R04" type="column" n="R04">ニ堪ヘサルニ由テ唯温煖芳香ノ囊藥ニ竜脳ヲ</ab>
-<ab xml:id="c029R05" type="column" n="R05">加ヘ乾罨スルヲ適當トス</ab>
-<ab xml:id="c029R06" type="column" n="R06">越<hi rend="bracketed">ヱ</hi>芰<hi rend="bracketed">キ</hi>布<hi rend="bracketed">フ</hi>的<hi rend="bracketed">テ</hi>昆<hi rend="bracketed">コン</hi>答<hi rend="bracketed">タ</hi>幾<hi rend="bracketed">キ</hi>屋<hi rend="bracketed">ヲ</hi>散<hi rend="bracketed">サ</hi>亞<hi rend="bracketed">ア</hi>細<hi rend="bracketed">チ</hi>亞<hi rend="bracketed">ア</hi>扶<hi rend="bracketed">チカ</hi><hi rend="bracketed">三國｜ノ名</hi></ab>
+<ab xml:id="c029R05" type="column" n="R05">加ヘ乾罨スルヲ適当トス</ab>
+<ab xml:id="c029R06" type="column" n="R06">越<hi rend="bracketed">ヱ</hi>芰<hi rend="bracketed">キ</hi>布<hi rend="bracketed">フ</hi>的<hi rend="bracketed">テ</hi>昆<hi rend="bracketed">コン</hi>答<hi rend="bracketed">タ</hi>幾<hi rend="bracketed">キ</hi>屋<hi rend="bracketed">ヲ</hi>散<hi rend="bracketed">サ</hi>亜<hi rend="bracketed">ア</hi>細<hi rend="bracketed">チ</hi>亜<hi rend="bracketed">ア</hi>扶<hi rend="bracketed">チカ</hi><hi rend="bracketed">三國｜ノ名</hi></ab>
 <ab xml:id="c029R07" type="column" n="R07">眼焮衝</ab>
-<ab xml:id="c029R08" type="column" n="R08">此症輕易ノ者ハ聖京倔眼焮衝ニ委似スト雖モ</ab>
-<ab xml:id="c029R09" type="column" n="R09">險惡危極ニ〆一人之ヲ感受スル時ハ速カニ慢</ab>
+<ab xml:id="c029R08" type="column" n="R08">此症軽易ノ者ハ聖京倔眼焮衝ニ委似スト<unclear>雖</unclear>氏</ab>
+<ab xml:id="c029R09" type="column" n="R09">険悪危極ニメ一人之ヲ感受スル片ハ速カニ慢</ab>
 <ab xml:id="c029R10" type="column" n="R10">延シ又不治ノ盲ヲナスニ至テハ喩ヘハ一人ノ</ab>
 <ab xml:id="c029L01" type="column" n="L01">病親族ニ傳ヘ軍卒一人ヨリ一陣ニ及ヒ水手一</ab>
 <ab xml:id="c029L02" type="column" n="L02">人ヨリ舩中悉ク傳染スルカ如シ此症ハ近頃知ル</ab>
-<ab xml:id="c029L03" type="column" n="L03">処ニ〆千七百年ノ末ニ當テ拂郎察ノ軍卒越芰</ab>
-<ab xml:id="c029L04" type="column" n="L04">布的地ヨリ傳播ス又諾厄里亞拂郎察散蔓セリ</ab>
-<ab xml:id="c029L05" type="column" n="L05">○舶夫ハ海岸ニ上テ其毒ヲ子ニ傳テ其眼目ヲ</ab>
+<ab xml:id="c029L03" type="column" n="L03">処ニメ千七百年ノ末ニ当テ拂郎察ノ軍卒越幾</ab>
+<ab xml:id="c029L04" type="column" n="L04">布的地ヨリ傳播ス又諾<unclear>厄</unclear>里亜拂郎察散蔓セリ</ab>
+<ab xml:id="c029L05" type="column" n="L05">○舩夫ハ海岸ニ上テ其毒ヲ子ニ傳テ其眼目ヲ</ab>
 <ab xml:id="c029L06" type="column" n="L06">傷フニ至ル又帨布ノ以テ毒ヲ傳ヒ健康ノ目ヲ</ab>
 <ab xml:id="c029L07" type="column" n="L07">侵スカ故ニ其毒傳染性タルヿヲ知リ妻子モ嚴</ab>
-<ab xml:id="c029L08" type="column" n="L08">ク其夫ヲ忌ミ避ル〻<unclear>至</unclear>ルリ</ab>
+<ab xml:id="c029L08" type="column" n="L08">ク其夫ヲ忌ミ避ル<unclear>ニ</unclear><unclear>至</unclear>ルリ</ab>
 <ab xml:id="c029L09" type="column" n="L09"><hi rend="bracketed">徴候</hi></ab>
 <ab xml:id="c029L10" type="column" n="L10">眼瞼大ニ腫脹疼痛シ其痛モ夜間殊ニ甚シク涙</ab>
 <pb n="030" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/29"/>
 <ab xml:id="c030R01" type="column" n="R01">液流瀝シ羞明スルヿ亦劇シク一二日間ニ眼球</ab>
 <ab xml:id="c030R02" type="column" n="R02">ノ半或ハ全体荒暴ス是レ此症ニ一種自家ノ</ab>
-<ab xml:id="c030R03" type="column" n="R03">性タル猛惡ノ徴ナリ○始メハ眼瞼内ニ砂ノ入</ab>
-<ab xml:id="c030R04" type="column" n="R04">ル如キヲ覺ヘ流涙〆眼瞼ノ結膜淡紅色ヲ現</ab>
-<ab xml:id="c030R05" type="column" n="R05">ワス輕症ノ者ハ上ノ前徴數月稽畱スルノ后チ</ab>
+<ab xml:id="c030R03" type="column" n="R03">性タル猛悪ノ徴ナリ○始メハ眼瞼内ニ砂ノ入</ab>
+<ab xml:id="c030R04" type="column" n="R04">ル如キヲ覺ヘ流涙メ眼瞼ノ結膜淡紅色ヲ現</ab>
+<ab xml:id="c030R05" type="column" n="R05">ワス軽症ノ者ハ上ノ前徴数月稽畄スルノ后チ</ab>
 <ab xml:id="c030R06" type="column" n="R06">羞明シテ眼瞼腫脹シ其結膜亦腫脹シテ天鵞絨</ab>
 <ab xml:id="c030R07" type="column" n="R07">ノ如クナリ粘液ノ流出著シク直チニ角膜ノ粘</ab>
 <ab xml:id="c030R08" type="column" n="R08">膜モ赤色トナル是レ角膜虹彩ヲ侵ス焮衝ノ劇</ab>
-<ab xml:id="c030R09" type="column" n="R09">度ノ徴ニ〆是ヨリ膿潰シテ眼球ヲ破壞スルニ</ab>
-<ab xml:id="c030R10" type="column" n="R10">至ル此症ニ於テハ假令主症ト云フ氏角膜醫或ハ紅</ab>
+<ab xml:id="c030R09" type="column" n="R09">度ノ徴ニメ是ヨリ膿潰シテ眼球ヲ破壊スルニ</ab>
+<ab xml:id="c030R10" type="column" n="R10">至ル此症ニ於テハ假令主症ト云フ氏角膜翳或ハ紅</ab>
 <ab xml:id="c030L01" type="column" n="L01">彩ノ脱出或ハ瞳孔愈着或ハ聖貌列萃竜<hi rend="bracketed">眼病｜ノ名</hi>等</ab>
-<ab xml:id="c030L02" type="column" n="L02">ヲ継發ス○熱劇烈ニ〆譫妄及ヒ脳ノ感ヲ兼ス</ab>
+<ab xml:id="c030L02" type="column" n="L02">ヲ継發ス○熱劇烈ニメ譫妄及ヒ脳ノ感ヲ兼ス</ab>
 <ab xml:id="c030L03" type="column" n="L03">ル者ハ紅彩ノ焮衝甚タシキト眼目ノ内外都テ</ab>
-<ab xml:id="c030L04" type="column" n="L04">疾患ニ罹ル徴ナルカ故ニ惡候トス然レ氏多ク</ab>
+<ab xml:id="c030L04" type="column" n="L04">疾患ニ罹ル徴ナルカ故ニ悪候トス然レ氏多ク</ab>
 <ab xml:id="c030L05" type="column" n="L05">ハ外部ノミ侵サルヽヲ常トス○近因ハ越芰布</ab>
 <ab xml:id="c030L06" type="column" n="L06">的ヨリ来ル傳染毒ナリ</ab>
 <ab xml:id="c030L07" type="column" n="L07"><hi rend="bracketed">治法</hi></ab>
@@ -580,39 +580,39 @@
 <ab xml:id="c030L09" type="column" n="L09"><hi rend="bracketed">第二</hi>適度ノ暗室ヲ清潔ニナシ之ニ居ラシム可シ</ab>
 <ab xml:id="c030L10" type="column" n="L10"><hi rend="bracketed">第三</hi>病ノ初期或ハ轉易ノ症ニ於テハ冷水ヲ以テ</ab>
 <pb n="031" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/30"/>
-<ab xml:id="c031R01" type="column" n="R01">屢々眼目ヲ洗フ時ハ此病ヲ遏止スルヿアリ之<hi rend="bracketed">ヲ</hi></ab>
+<ab xml:id="c031R01" type="column" n="R01">屢々眼目ヲ洗フ片ハ此病ヲ遏止スルヿアリ之<hi rend="bracketed">ヲ</hi></ab>
 <ab xml:id="c031R02" type="column" n="R02">寒冷ハ其傳染毒ニ抗抵スル効力サルニ由レリ</ab>
-<ab xml:id="c031R03" type="column" n="R03">故ニ氷雪等モ又用フベキ者ナリ</ab>
-<ab xml:id="c031R04" type="column" n="R04"><hi rend="bracketed">第四</hi>然レ氏疼痛已ニ著シク焮衝烈シキ時ハ直</ab>
-<ab xml:id="c031R05" type="column" n="R05">チニ刺絡ノ大量ノ血ヲ瀉ラスベシ又身体健康</ab>
-<ab xml:id="c031R06" type="column" n="R06">ニ〆熱ト譫妄トヲ發見スル時ハ顳顬ノ動脉ヲ</ab>
-<ab xml:id="c031R07" type="column" n="R07">刺シ瘡口ヲ濶大ニ〆眩暈ヲ發スルニ至ルマテ</ab>
-<ab xml:id="c031R08" type="column" n="R08">血ヲ瀉シ尔后顳顬ト肛門トニ水蛭ヲ置キ頭ニ</ab>
+<ab xml:id="c031R03" type="column" n="R03">故ニ氷雪等モ又用フ<unclear>ヘ</unclear>キ者ナリ</ab>
+<ab xml:id="c031R04" type="column" n="R04"><hi rend="bracketed">第四</hi>然レ氏疼痛已ニ著シク焮衝烈シキ片ハ直</ab>
+<ab xml:id="c031R05" type="column" n="R05">チニ刺絡ノ大量ノ血ヲ漏ラスベシ又身体健康</ab>
+<ab xml:id="c031R06" type="column" n="R06">ニメ熱ト譫妄トヲ發見スル片ハ顳顬ノ動脉ヲ</ab>
+<ab xml:id="c031R07" type="column" n="R07">刺シ瘡口ヲ濶大ニメ眩暈ヲ發スルニ至ルマテ</ab>
+<ab xml:id="c031R08" type="column" n="R08">血ヲ漏シ尓后顳顬ト肛門トニ水蛭ヲ置キ頭ニ</ab>
 <ab xml:id="c031R09" type="column" n="R09">寒蒸法ヲ施シ刺戟ノ脚湯ヲ行フベシ</ab>
-<ab xml:id="c031R10" type="column" n="R10"><hi rend="bracketed">第五</hi>病ノ初日刺絡ヲ施スノ后チニ次テ湧吐スベ</ab>
-<ab xml:id="c031L01" type="column" n="L01">キ許リニ吐酒石ヲ内服セシメ其后發泡劑トナ</ab>
-<ab xml:id="c031L02" type="column" n="L02">シテ此ノ溶水ヲ与フ第二日ニ至テハ甘汞<hi rend="bracketed">四｜分</hi>ヲ</ab>
-<ab xml:id="c031L03" type="column" n="L03">二次ニ与ヘ以テ下利セシメ状態ニ隨テ刺絡水</ab>
+<ab xml:id="c031R10" type="column" n="R10"><hi rend="bracketed">第五</hi>病ノ初日刺絡ヲ施スノ后チニ次テ涌吐スベ</ab>
+<ab xml:id="c031L01" type="column" n="L01">キ許リニ吐酒石ヲ内服セシメ其后發呃剤トナ</ab>
+<ab xml:id="c031L02" type="column" n="L02">シテ此ノ溶水ヲ与フ第二日ニ至テハ甘汞<hi rend="bracketed">四｜ム</hi>ヲ</ab>
+<ab xml:id="c031L03" type="column" n="L03">二次ニ与ヘ以テ下利セシメ状態ニ随テ刺絡水</ab>
 <ab xml:id="c031L04" type="column" n="L04">蛭ヲ再ヒ行フベシ</ab>
 <ab xml:id="c031L05" type="column" n="L05"><hi rend="bracketed">第六</hi>初ノ外汞水若ハ鉛糖水ニ阿芙蓉ヲ和シ微</ab>
 <ab xml:id="c031L06" type="column" n="L06">温ニナシテ眼目ヲ蒸湯ス虹彩焮衝ノ徴アル者</ab>
-<ab xml:id="c031L07" type="column" n="L07">ハ之ニ<hi rend="bracketed">ヒヨスヱキス</hi>ヲ加ヘ終リニ至リ項ニ芥</ab>
-<ab xml:id="c031L08" type="column" n="L08">菁膏ヲ貼シ消酸銀溶劑ニ<hi rend="bracketed">ラウタニュム</hi>ヲ加ヒ</ab>
-<ab xml:id="c031L09" type="column" n="L09">或ハ刺泌斯実那担和<hi rend="bracketed">製劑ノ｜詳</hi>ノ溶劑ヲ外用</ab>
-<ab xml:id="c031L10" type="column" n="L10">スベシ若シ病慢性トナル時ハ左ノ膏ヲ良トス</ab>
+<ab xml:id="c031L07" type="column" n="L07">ハ之ニ<hi rend="bracketed">ヒヨスヱキス</hi>ヲ加ヘ終リニ至リ頸ニ芫</ab>
+<ab xml:id="c031L08" type="column" n="L08">菁膏ヲ貼シ消酸銀溶剤ニ<hi rend="bracketed">ラウタニュム</hi>ヲ加ヒ</ab>
+<ab xml:id="c031L09" type="column" n="L09">或ハ刺泌斯実肟担私<hi rend="bracketed">製剤ノ｜未詳</hi>ノ溶剤ヲ外用</ab>
+<ab xml:id="c031L10" type="column" n="L10">スベシ若シ病慢性トナル片ハ左ノ膏ヲ良トス</ab>
 <pb n="032" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/31"/>
-<ab xml:id="c032R01" type="column" n="R01"><hi rend="bracketed">赤降汞</hi><hi rend="bracketed">六｜分</hi><hi rend="bracketed">僕多児<hi rend="bracketed">ホートル</hi><hi rend="bracketed">無塩ノ｜者二<unclear>ヲ</unclear></hi></hi><hi rend="bracketed">鉛醋</hi>〔阿芙蓉丁</ab>
-<ab xml:id="c032R02" type="column" n="R02">幾〕<hi rend="bracketed">各半｜<unclear>ヲ</unclear></hi>右研磨混和〆軟膏トナス眼目ノ</ab>
-<ab xml:id="c032R03" type="column" n="R03">知覺鋭敏ニ〆之レニ堪ヱサル者ハ用ルヿ勿レ</ab>
+<ab xml:id="c032R01" type="column" n="R01"><hi rend="bracketed">赤降汞</hi><hi rend="bracketed">六｜ム</hi><hi rend="bracketed">僕多児<hi rend="bracketed">ホートル</hi><hi rend="bracketed">無塩ノ｜者二了</hi></hi><hi rend="bracketed">鉛醋</hi><hi rend="bracketed">阿芙蓉丁</hi></ab>
+<ab xml:id="c032R02" type="column" n="R02"><hi rend="bracketed">幾</hi><hi rend="bracketed">各半｜了</hi>右研磨混和メ軟膏トナス眼目ノ</ab>
+<ab xml:id="c032R03" type="column" n="R03">知覺鋭敏ニメ之レニ堪ヱサル者ハ用ルヿ勿レ</ab>
 <ab xml:id="c032R04" type="column" n="R04"><hi rend="bracketed">第七</hi>既ニ刺絡ヲ行フノ后頭痛眼再發シ夜間安</ab>
-<ab xml:id="c032R05" type="column" n="R05">靜ナラサル者ハ甘汞ニ阿芙蓉ヲ加ヘ用ユルヲ</ab>
-<ab xml:id="c032R06" type="column" n="R06">適當ス又宵ニ當テ　吐根<hi rend="bracketed">半｜分</hi>ヲ以テ此散ヲ製シ</ab>
+<ab xml:id="c032R05" type="column" n="R05">静ナラサル者ハ甘汞ニ阿芙蓉ヲ加ヘ用ユルヲ</ab>
+<ab xml:id="c032R06" type="column" n="R06">適当ス又宵ニ当テ　吐根<hi rend="bracketed">半｜ム</hi>ヲ以テ此散ヲ製シ</ab>
 <ab xml:id="c032R07" type="column" n="R07">一服トス</ab>
-<ab xml:id="c032R08" type="column" n="R08"><hi rend="bracketed">第八</hi>轉帰良善ヲ得ルノ后チ羞明ヲ遺ス時ハ</ab>
-<ab xml:id="c032R09" type="column" n="R09">逢砂或ハ　明礬ノ溶解劑ヲ適當トス</ab>
-<ab xml:id="c032R10" type="column" n="R10"><hi rend="bracketed">第九</hi>轉帰冝シク〆瞳孔委ク膿潰セサルモノモ</ab>
+<ab xml:id="c032R08" type="column" n="R08"><hi rend="bracketed">第八</hi>轉帰良善ヲ得ルノ后チ羞明ヲ遺ス片ハ</ab>
+<ab xml:id="c032R09" type="column" n="R09">逢砂或ハ　明礬ノ溶解剤ヲ適当トス</ab>
+<ab xml:id="c032R10" type="column" n="R10"><hi rend="bracketed">第九</hi>轉帰冝シクメ瞳孔委ク膿潰セサルモノモ</ab>
 <ab xml:id="c032L01" type="column" n="L01">翳ヲ遺シ角膜曇暗トナル此ノ如キ者ハ諸術効</ab>
-<ab xml:id="c032L02" type="column" n="L02">ナシ予千八百十八年<hi rend="bracketed">コツチンゲン</hi><hi rend="bracketed">地名</hi>ニ於テ見</ab>
+<ab xml:id="c032L02" type="column" n="L02">ナシ予十八百十八年<hi rend="bracketed">コツチンゲン</hi><hi rend="bracketed">地名</hi>ニ於テ見</ab>
 <ab xml:id="c032L03" type="column" n="L03">ル処ノ症皆右ニ列挙スルカ如シ</ab>
 <pb n="033" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/32"/>
 <pb n="034" facs="https://kokusho.nijl.ac.jp/biblio/300055006/canvas/33"/></div></body></text></TEI>

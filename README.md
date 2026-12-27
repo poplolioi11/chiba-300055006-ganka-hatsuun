@@ -2,13 +2,13 @@
 
 《眼科發蘊》是日本醫家和田泰然的眼科譯稿。千葉大學亥鼻分館藏本卷首署「江戸　和田泰然　譯稿」，國書資料庫著錄原著者為 Georg Friedrich Most。書中描述眼部發紅、疼痛、畏光等現象，以「顯證」「預後」「區別」等小標題組織說明。漢字、片假名與音譯詞並列，便於追查歐洲眼科概念在近世日本的譯名及其在不同段落中的用法。
 
-部分轉錄。第 021 幅涉及感染操作，僅保留版面與欄號，20 欄各以〓代示，不計為已校正文。一冊 34 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。AI 初錄，尚未逐欄回圖覆核。疑讀另標，未經人工全文校訂。
+部分轉錄。第 021 幅涉及感染操作，僅保留版面與欄號，20 欄各以〓代示，不計為已校正文。一冊 34 幅均可定位原圖，提供逐欄本、閱讀本、TXT、JSON、TSV、TEI XML 與 PDF。兩份獨立 AI 讀稿經逐欄回圖裁定，附校訂紀錄。疑讀另標，未經人工全文校訂。
 
 Ganka hatsuun is Wada Taizen’s Japanese translation of ophthalmological writing attributed to Georg Friedrich Most in the Union Catalogue Database of Japanese Texts. The copy at Chiba University Library describes redness, pain and sensitivity to light under headings for symptoms, prognosis and distinctions between disorders. Its combination of kanji, katakana and phonetic transcriptions allows readers to trace how European ophthalmic terms entered Japanese medical writing.
 
-Partial transcription. Frame 021 is excluded from textual review because it contains a procedure involving infection. Its 20 columns are represented by 〓 for layout only. All 34 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Initial AI transcription, pending image review. Doubtful readings are marked. No full human collation.
+Partial transcription. Frame 021 is excluded from textual review because it contains a procedure involving infection. Its 20 columns are represented by 〓 for layout only. All 34 frames link to their images. The release includes column and reading editions in TXT, JSON, TSV, TEI XML and PDF. Two independent AI readings checked against the image, with a decision log. Doubtful readings are marked. No full human collation.
 
-**v0.1.0** · [本版下載](https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun/releases/tag/v0.1.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055006) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055006/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun)
+**v0.2.0** · [本版下載](https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun/releases/tag/v0.2.0) · [書誌](https://kokusho.nijl.ac.jp/biblio/300055006) · [IIIF](https://kokusho.nijl.ac.jp/biblio/300055006/manifest) · [GitHub](https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun)
 
 ## 閱讀與查證 · Reading and verification
 
@@ -34,14 +34,14 @@ Each reading format preserves Japanese kana, ligatures and circles without addin
 ## 檔案與限制 · Files and limitations
 
 - [book.json](book.json) 與 [columns.tsv](columns.tsv) 保存逐欄文字。[book.tei.xml](book.tei.xml) 以 pb 標幅、ab 標欄或項目、hi 標欄內成對的〔 〕、unclear 標暫讀、gap 標未辨。XML 已解析及核對字串，未作專門 TEI schema 認證。
-- [uncertainty.tsv](uncertainty.tsv) 索引 43 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 44 則逐幅說明，兩表可重疊，不可相加為錯字數。
+- [uncertainty.tsv](uncertainty.tsv) 索引 52 組行內標記，offset 自欄首第 0 個 Unicode 碼位起，含編輯符號。另見 [annotations.tsv](annotations.tsv) 所列 52 則逐幅說明，兩表可重疊，不可相加為錯字數。
 - [frames.tsv](frames.tsv) links each IIIF canvas and the source image used for review. SHA-256 values describe those image bytes. [statistics.json](statistics.json) counts marked spans and notes separately.
-- 初錄版尚無覆核訂正表。 This initial edition has no review log.
+- [changes.json](changes.json) 列逐題處理與圖像定位，含保留及待核。對讀[初錄版](https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun/tree/v0.1.0)。 The review log records editorial decisions, including unchanged and unresolved readings.
 - JSON and TSV retain the marked columns. TEI XML was parsed and checked against them without a formal TEI schema validation. The uncertainty index counts marked spans from offset zero within each column. Frame notes may overlap with those spans. Neither count measures errors.
 
 ## Methods
 
-<p>AI 依影像逐幅初錄。逐欄記錄漢字、片假名、合字、圈記與小注。透字不重錄。用欄號及原幅連結核對題署、譯名、破損與疑讀。未按現代醫學術語改寫原詞。</p><p>Initial AI transcription from the images. Columns preserve kanji, katakana, ligatures, circles and smaller notes. Show-through is excluded. Column identifiers and image links locate the attribution, translated terms, damaged passages and tentative readings. Historical terms have not been modernized.</p>
+<p>兩份獨立 AI 讀稿分開封存，逐幅對照原圖，保留校記與疑讀。逐欄記錄漢字、片假名、合字、圈記與小注。透字不重錄。用欄號及原幅連結核對題署、譯名、破損與疑讀。未按現代醫學術語改寫原詞。</p><p>Two independent AI readings were checked against the scans. Decisions and uncertainties are recorded. Columns preserve kanji, katakana, ligatures, circles and smaller notes. Show-through is excluded. Column identifiers and image links locate the attribution, translated terms, damaged passages and tentative readings. Historical terms have not been modernized.</p>
 
 ## Notes
 
@@ -51,6 +51,6 @@ Each reading format preserves Japanese kana, ligatures and circles without addin
 
 ## 引用和訂正 · Citation and corrections
 
-曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《眼科發蘊》（和田泰然譯稿，千葉大學附屬圖書館亥鼻分館，國書 300055006） / Ganka hatsuun — Wada Taizen’s Japanese Translation of Georg Friedrich Most on Ophthalmology*. v0.1.0. GitHub. https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun/releases/tag/v0.1.0
+曲宸宇（Chen-Yu Chu）整理。Chu, Chen-Yu (2026). *《眼科發蘊》（和田泰然譯稿，千葉大學附屬圖書館亥鼻分館，國書 300055006） / Ganka hatsuun — Wada Taizen’s Japanese Translation of Georg Friedrich Most on Ophthalmology*. v0.2.0. GitHub. https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun/releases/tag/v0.2.0
 
 請透過 [GitHub Issues](https://github.com/poplolioi11/chiba-300055006-ganka-hatsuun/issues) 提供版本、幅欄、現讀、建議讀法與原圖依據。Use the version URL and column ID to report a correction. See [rights](LICENSE.md).
